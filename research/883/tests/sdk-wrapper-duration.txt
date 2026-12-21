@@ -1,0 +1,6 @@
+Flutter: PASS iOS bridge passes 2500 through unchanged for 2500 ms and preserves the per-file channel count
+ReactNative: PASS iOS bridge passes 2500 through unchanged for 2500 ms and preserves the per-file channel count
+Capacitor: PASS iOS bridge passes 2500 through unchanged for 2500 ms and preserves the per-file channel count
+PASS Android SDK maps 10000 bytes to 2500 ms at 1 channel and 1240 ms at 2 channels
+PASS Whole-second bridge conversion maps 2500 / 1240 / 740 ms to 2 / 1 / 0 s
+PASS Counting 185 additional bytes as audio changes the mono estimate from 2500 to 2540 ms

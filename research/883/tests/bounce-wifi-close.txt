@@ -1,0 +1,3 @@
+OBSERVED: two failed exports count as two processed files and the queue reports completed
+OBSERVED: Wi-Fi close during transfer reports completed even with zero exported files and one still queued
+No real SDK, Wi-Fi, BLE, recordings or device used.

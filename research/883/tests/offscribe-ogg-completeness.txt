@@ -1,0 +1,6 @@
+complete | validator ok, missingPages=0, duration=4.0 | reader ok, packetSamples=192960, concealmentSamples=0, missingPages=0
+absent-end | validator rejected, Incomplete Ogg stream (missing end-of-stream, 6 pages). Last pages: p1 s1 #0 BOS g0 | reader ok, packetSamples=192000, concealmentSamples=0, missingPages=0
+half-end | validator rejected, Truncated Ogg page at end of file (after page 6). Last pages: p1 s1 #0 BOS g0 | reader ok, packetSamples=192000, concealmentSamples=0, missingPages=0
+missing-middle | validator ok, missingPages=1, duration=4.0 | reader ok, packetSamples=192960, concealmentSamples=48000, missingPages=1
+duplicate | validator rejected, Discontinuous Ogg stream: sequence 3 after 3 (page 5). Last pages: p1 s1 #0 BOS g0 | reader rejected, Repeated Ogg page in Opus stream
+bad-crc | validator rejected, Ogg page checksum mismatch at page 4. Last pages: p1 s1 #0 BOS g0 | reader rejected, Ogg page checksum mismatch

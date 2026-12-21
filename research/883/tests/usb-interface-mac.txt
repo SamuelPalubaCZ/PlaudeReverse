@@ -1,0 +1,14 @@
+PASS: composite audio, CDC control and CDC data are counted separately
+PASS: duplicate registry references are counted once; child device gets its own storage
+PASS: mode changes are detectable without serials or names; old snapshot remains compatible
+PASS: audio and both serial nodes are attributed to their own USB interfaces
+PASS: whole media and slices stay distinct; a nested device gets its own attribution
+PASS: BSD names, serial paths, audio UID and device strings are omitted
+PASS: identical VID/PID devices retain separate aliases through reordering; only the known product marker appears
+PASS: removal and replacement of a same-VID/PID device remains visible with unchanged class counts
+PASS: optional Plaud filter labels exact FF/FF/FF host devices and interfaces separately
+PASS: timeline records service changes and unplugging without fabricating a removal on read failure
+PASS: failed-only timeline has no successful baseline and can be identified in the summary
+PASS: missing IOService output is considered empty only after checking the USB plane
+PASS: timeline sees a USB device without published interfaces and detects a raw link-speed change under the same VID/PID
+PASS: host and legacy speed codes are mapped independently; conflicting, unknown and descriptor-only values stay explicit

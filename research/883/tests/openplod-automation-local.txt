@@ -1,0 +1,38 @@
+OpenPlod d7826e87a842e6f16913816a4a5978b4cb3bec41
+Bun test fixtures on macOS, in-memory databases and mocked transports.
+
+bun test v1.3.14 (d1632b29)
+
+src/automation/rules.test.ts:
+(pass) triggers match source, type, tag and minimum duration; unknown duration never satisfies a minimum [1.48ms]
+(pass) enabling a rule that sends to a cloud provider or external URL requires explicit acknowledgement [12.80ms]
+(pass) preview lists matching recordings, the providers that would receive audio and text, and an unknown cost [1.75ms]
+(pass) a matching import runs every step once, in order, and retries never duplicate downstream writes [4.15ms]
+(pass) local-only mode and changed providers are re-checked when a step runs [1.47ms]
+(pass) an interrupted generation is reported as unknown, and a manual retry uses a fresh key [3.98ms]
+(pass) disabling a rule cancels its waiting runs; missing collections are skipped; webhook notifications are queued once [2.48ms]
+(pass) the automations API previews, saves and lists rules with run history [7.67ms]
+(pass) run history loads a page of runs and their steps in a fixed number of queries [9.83ms]
+
+src/automation/tasks.test.ts:
+(pass) action items become local drafts once; spoken due dates stay text until a person sets a date [6.81ms]
+(pass) only approved tasks export, each exactly once per connector, with the remote id stored [4.19ms]
+(pass) an uncertain export is unknown and is resent only when explicitly asked; a refusal can be retried [1.12ms]
+(pass) Linear and Notion requests use their documented shapes [1.28ms]
+(pass) the calendar file has one all-day event per dated task and escapes text [1.18ms]
+(pass) listing drafts and building a calendar do not query once per task [2.54ms]
+
+ 15 pass
+ 0 fail
+ 151 expect() calls
+Ran 15 tests across 2 files. [131.00ms]
+bun test v1.3.14 (d1632b29)
+
+src/automation/webhooks.test.ts:
+(pass) local-only mode blocks external endpoints, and an interrupted delivery is recovered as unknown [10.23ms]
+
+ 1 pass
+ 8 filtered out
+ 0 fail
+ 5 expect() calls
+Ran 1 test across 1 file. [58.00ms]

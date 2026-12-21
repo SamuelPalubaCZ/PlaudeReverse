@@ -1,0 +1,26 @@
+Official Anatel open dataset, retrieved 20 December 2026
+https://www.anatel.gov.br/dadosabertos/paineis_de_dados/certificacao_de_produtos/produtos_certificados.zip
+ZIP SHA256: d53fb1a4a77d6aef261a9c5d7b7247457025fa56aaa0206c5d3eba8bb4f48ac1
+CSV member produtos_certificados/Produtos_Homologados_Anatel.csv ZIP timestamp (2026, 12, 19, 11, 29, 42) bytes 49262217 CSV physical lines 160866
+Exact certificate / homologation / PN0300–PN0309 matches: 1
+Data da Homologação 23/07/2026
+Número de Homologação 043352618790
+Nome do Solicitante MAR COMERCIO DE COSMETICOS, ALIMENTOS E ELETRONICOS LTDA
+CNPJ do Solicitante 27989257000255
+Certificado de Conformidade Técnica DEKRA-00845-26
+Data do Certificado de Conformidade Técnica 19/06/2026
+Data de Validade do Certificado 2028-06-19 00:00:00.000000
+Código de Situação do Certificado (blank)
+Situação do Certificado (blank)
+Código de Situação do Requerimento (blank)
+Situação do Requerimento Homologação Emitida
+Nome do Fabricante Plaud Inc.
+Modelo PN0300
+Nome Comercial Plaud Note Pro AI Note Taker
+Categoria do Produto (blank)
+Tipo do Produto Transceptor de Radiação Restrita
+IC_ANTENA (blank)
+IC_ATIVO (blank)
+País do Fabricante Estados Unidos da América
+CodUIT (blank)
+CodISO (blank)

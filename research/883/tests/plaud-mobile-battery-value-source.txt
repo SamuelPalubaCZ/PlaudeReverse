@@ -1,0 +1,23 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK DEX reading of yw3$e, to8, x59, c68, y59, ce8 and pg8.
+
+The batteryLevelUpdate callback constructs BatteryState(new SDK percent,
+previous charging Boolean). chargingStatusChange constructs
+BatteryState(previous percent, new SDK charging Boolean).
+The to8.r state writer combines the SDK-supplied serial with the state;
+it drops a duplicate when both the numeric/charging state and serial
+are unchanged. x59.b records the supplied serial and value and updates a
+shared observable. There is no current-device equality guard at that
+specific write call. No late callback from a physical device was tested.
+The explicit y59.g request path reuses an in-flight request by matching
+the remembered serial and request selector unless fresh recovery is requested.
+The result is annotated with the requested serial. The ce8.h detail refresh
+rejects missing and negative battery readings, and pg8 writes the percentage
+and charging flag into the device model. The observed paths pass the percentage
+without a special 95% correction. This does not cover every logger or widget.
+c68.b exposes the battery state used by the known OTA preflight.
+
+The official 95% note is post-update gauge calibration guidance. No firmware
+or battery measuring cycle was performed. The owner's 82% report and the
+standard BLE battery characteristic reading 0% are distinct older evidence.

@@ -1,0 +1,4 @@
+PASS iOS sample: current version independent; late positive result can decorate another device
+PASS Bounce: current version independent; late positive result can decorate another device
+PASS Android: update requires a greater numeric version and a nonblank download field
+PASS Android: displayed semantic input, T prefix and absent value fall back to zero in comparison

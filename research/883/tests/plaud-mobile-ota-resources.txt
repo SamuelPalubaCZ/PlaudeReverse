@@ -1,0 +1,27 @@
+December 20, 2026. APK: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud.
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Public SDK AAR SHA-256: 7be0b9bbcaa68eeff1345ac375533aefd4ac7dd3622cea24893c6d17888e7bf8
+
+Archive inventory:
+  No named firmware/OTA member or .dfu/.img/.hex/.fwp/.fw member in the APK inventory.
+  ZIP member       Plausible identified content
+  AssetManifest.bin  Flutter asset manifest, 2 bytes
+  DebugProbesKt.bin  Java-class magic cafebabe, 1728 bytes
+  TZDB.dat           TZDB magic, 102994 bytes
+  No separate recognizable packaged update in the AAR member names.
+
+Exact ASCII string IDs in classes.dex through classes4.dex:
+  V1.1.6, V65798 and PN0300: none of these exact strings in the checked tables.
+  Generic keys: firmware_version in classes.dex; firmwareVersion in classes2.dex.
+
+apkanalyzer resources value --config default --type string:
+  firmware_update_via_ble: Bluetooth update label
+  firmware_update_via_wlan: faster Wi-Fi update label
+  firmware_update_use_ble_instead: use Bluetooth fallback label
+  firmware_update_wifi_connect_failed: device hotspot proximity or Bluetooth fallback
+  firmware_update_ota_pro_not_charging: device plugged in and at least 20% battery
+  firmware_update_ota_skip_version: skip update label
+  firmware_update_ota_succeed_version: version label
+
+Scope: archive filenames, identified file headers, exact DEX strings, default resource text.
+No account request, device update, package extraction beyond small headers, or runtime verification.

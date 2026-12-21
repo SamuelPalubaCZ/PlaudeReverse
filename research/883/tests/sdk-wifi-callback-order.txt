@@ -1,0 +1,5 @@
+PASS: join success alone requests no list; handshake requests one; later join failure is ignored
+OBSERVED: join failure before the queued state change closes the accepted session after requesting a list
+OBSERVED: an injected success after teardown returns to transferring and requests a list
+OBSERVED: a repeated success requests the list again
+No real SDK, network, recorder or audio used. Callback delivery order is synthetic.

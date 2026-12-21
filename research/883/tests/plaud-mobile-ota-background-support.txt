@@ -1,0 +1,22 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: normal updater ability reporting, idle guards, and diagnostics.
+Method: Android SDK apkanalyzer dex code of yw3, its BLE listener, to8,
+emq, tmq, fdq, and hl8. No live firmware check, transfer, or installation.
+
+The stock updater injects fdq case 0x15 as SilentOtaDeps.silentSupported.
+It reads to8.Z, the exposed flow from yw3.Z. The latter is initialized false.
+yw3's deviceNewFeature callback writes the Boolean used by that flow and
+logs the associated name silentBleOtaSupport. It is not inferred solely from
+the serial prefix. hl8 waits up to 5000 ms for the feature report before
+deciding with the current Boolean. That timeout does not report a definite
+firmware rejection.
+emq checks this flow before package prefetch and again before starting a
+background push. A pending package must remain associated with the same
+recorder and its target version must be newer. Independent idle checks
+account for recording, transfers, file sync, Wi-Fi to the recorder,
+other OTA activity, log packaging, and unfinished prefetch.
+The diagnostic token silentBleOtaSupport may verify the reported capability
+when the same connection also reports the deviceNewFeature callback. Match the
+device/build in the same session and redact user identifiers in retained logs.
+No such report on physical 883 / V1.1.6 / P22 was established in this step.

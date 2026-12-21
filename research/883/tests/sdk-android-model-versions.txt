@@ -1,0 +1,15 @@
+v1.1.8 d532d5a4ddff3714bc153f51467589cfd6b12f4c SHA-256 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce
+  No sdk.PlaudDeviceModel in this SDK; the public model probe does not apply.
+v1.1.9 31a6ba0712e498036f7d4271ac27eac0c2e4869d SHA-256 a7d2bdde9f1e5a14436424351d8d777e803292b70c5151c33c3657a299273e4d
+881: model=NOTE_PRO, supported=true
+882: model=NOTE_PIN_S, supported=true
+883: model=null, supported=false
+v1.1.10 bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405 SHA-256 7be0b9bbcaa68eeff1345ac375533aefd4ac7dd3622cea24893c6d17888e7bf8
+881: model=NOTE_PRO, supported=true
+882: model=NOTE_PIN_S, supported=true
+883: model=null, supported=false
+v1.1.8 substituted into a temporary copy of the v1.1.10 template: Unresolved reference: PlaudDeviceModel
+v1.1.8 substituted into a temporary copy of the v1.1.10 template: Cannot find a parameter with this name: supportedModels
+v1.1.8 substituted into a temporary copy of the v1.1.10 template: BUILD FAILED
+v1.1.9 in the v1.1.10 template: com.plaud.template.AudioExportFormatTest: 5 tests, 0 failures, 0 errors
+v1.1.9 in the v1.1.10 template: com.plaud.template.DeviceModelWhitelistTest: 5 tests, 0 failures, 0 errors

@@ -1,0 +1,29 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Date: 2026-12-20 Europe/Prague.
+Scope: ordinary Android USB API and standard intent references.
+
+Checked every string ID of each DEX. Searched for Android USB class
+descriptor prefixes, standard USB action/extra prefixes, and conventional
+device/accessory attach/detach and USB_PERMISSION tokens.
+                          strings  classes  action/extra  tokens
+  classes.dex              49855        0             0       0
+  classes2.dex             49445        0             0       0
+  classes3.dex             56168        0             0       0
+  classes4.dex               179        0             0       0
+Additional executable literal reference scan over all four DEX files
+reported zero methods loading those standard action strings.
+
+Decoded manifest: usb.host (optional), USB_DEVICE_ATTACHED and DETACHED,
+FF/FF/FF device filter referenced at application level. No usb.accessory
+feature or USB_ACCESSORY_ATTACHED/DETACHED declarations. No connected Android
+appeared in adb devices -l. No runtime USB connection was attempted.
+
+Public comparison:
+  English support 50947269502105, updated December 16, 2026: device files
+  cannot be accessed on a computer over USB. Follow the mobile app workflow.
+  Japanese support of the same article, updated November 30, 2026, explicitly
+  says Note Pro has never supported USB file access under the computer FAQ.
+  The checked regional product catalog language is Cable transfer to app.
+These claims describe different endpoints and leave the exact mobile
+platform, firmware and supported connection mode unverified.

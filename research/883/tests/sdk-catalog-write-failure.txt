@@ -1,0 +1,13 @@
+iOS: blocked catalog write still issues a delete request in the fake transport
+iOS: absent catalog row still issues a delete request in the fake transport
+iOS: normal write persists the media path
+iOS: a synthetic completion with no media file still persists the path and requests deletion
+iOS: local delete using a pre-sync item removes catalog metadata and leaves audio
+iOS: local delete with the current item removes metadata and audio
+Android: blocked catalog write throws before the fake transport receives a delete request
+Android: absent catalog row still issues a delete request in the fake transport
+Android: normal write persists the media path
+Android: the real Opus repair creates an empty file for a missing path; synthetic completion still persists it and requests deletion
+Android: local delete using a pre-sync item removes catalog metadata and leaves audio
+Android: local delete with the current direct path removes metadata and audio
+Android: local delete leaves audio that the playback resolver finds in the export directory

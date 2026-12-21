@@ -1,0 +1,5 @@
+same-phase.wav: duration 2.0 s, 32000 mono samples at 16 kHz, RMS 0.215781
+opposite-phase.wav: duration 2.0 s, 32000 mono samples at 16 kHz, RMS 0.000000
+right-only.wav: duration 2.0 s, 32000 mono samples at 16 kHz, RMS 0.107890
+PASS: mono conversion mixes channels; opposite-polarity signals cancel while a right-only tone survives.
+Original Offscribe WAV reader on macOS AVFoundation. Ogg dispatch unused; no mobile device or recorder.

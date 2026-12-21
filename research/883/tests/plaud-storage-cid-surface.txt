@@ -1,0 +1,10 @@
+Public iOS declares CID query/result; Android SDK interface and response getter are present.
+Android formats bytes as hex, skips framing, lowercases the remainder and can return an empty string. The CID getter applies no 16-byte payload-length check.
+Synthetic cases, after upstream response acceptance and with synthetic framing only:
+payload bytes=0 getter output characters=0
+payload bytes=1 getter output characters=2
+payload bytes=16 getter output characters=32
+payload bytes=20 getter output characters=40
+No direct interface call in the four Android APK DEX tables was identified by the method-reference scan.
+Plaude Archiver e87f345 lists the query in diagnostics and prints raw replies; no decoded physical CID published in its device operations note.
+No actual device identifier, storage image, audio, account or recorder accessed.

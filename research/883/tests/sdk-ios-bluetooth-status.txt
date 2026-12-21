@@ -1,0 +1,3 @@
+PASS: cold template scan is attempted after unauthorized state; Bounce exposes denied
+PASS: powered-off blocks scanning; transient resetting retains the template's previous power flag
+PASS: observing powered-on does not restart the template's failed scan by itself

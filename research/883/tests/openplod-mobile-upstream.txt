@@ -1,0 +1,16 @@
+bun test v1.3.14 (d1632b29)
+
+../../../../../private/tmp/tmp.wGqIXRkhQl/OpenPlod-d7826e87a842e6f16913816a4a5978b4cb3bec41/web/src/lib/mobile-upload.test.ts:
+(pass) resumable mobile upload > sends chunks and returns the verified acknowledgement [4.99ms]
+(pass) resumable mobile upload > recovers from network failures by resynchronizing the offset [0.90ms]
+(pass) resumable mobile upload > restarts once when the desktop rejects the assembled fingerprint [0.71ms]
+(pass) resumable mobile upload > gives up after repeated failures without progress, leaving the caller to keep the audio [0.47ms]
+(pass) resumable mobile upload > reports an older desktop as unsupported so the single-request path can be used [0.13ms]
+(pass) outbox rules > only fingerprint-matched acknowledgements count as verified [0.12ms]
+(pass) outbox rules > cleanup selects only verified copies older than the retention window [0.35ms]
+(pass) outbox rules > summarizes waiting, failed, stored, and bytes used [0.09ms]
+
+ 8 pass
+ 0 fail
+ 16 expect() calls
+Ran 8 tests across 1 file. [86.00ms]

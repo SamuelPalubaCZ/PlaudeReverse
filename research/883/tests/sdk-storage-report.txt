@@ -1,0 +1,6 @@
+PASS Before the first storage reply the initialized model renders 0.0 GB / 0.0 GB
+PASS 64 decimal GB renders as 59.6 GB because the template divides by 2^30
+PASS A simulated full-storage start reaches the recording state, without opening a stream
+PASS Changing only the estimated recording duration does not affect the stock display
+OBSERVED A stop for a different session with no file clears the current session state
+OBSERVED Two stop callbacks without a saved file each schedule a later sync call

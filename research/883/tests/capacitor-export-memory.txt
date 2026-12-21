@@ -1,0 +1,6 @@
+stream: input=1 bytes, base64=-, max_rss=40.4 MiB, identical output
+bridge: input=1 bytes, base64=4, max_rss=39.5 MiB, identical output
+stream: input=16777216 bytes, base64=-, max_rss=53.9 MiB, identical output
+bridge: input=16777216 bytes, base64=22369624, max_rss=120.3 MiB, identical output
+stream: input=104857600 bytes, base64=-, max_rss=62.1 MiB, identical output
+bridge: input=104857600 bytes, base64=139810136, max_rss=514.5 MiB, identical output

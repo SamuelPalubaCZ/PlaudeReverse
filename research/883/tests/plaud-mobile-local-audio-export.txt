@@ -1,0 +1,17 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: supported local audio export of already available media, not protected media processing.
+
+nia.e first resolves a local source and has a distinct download-and-recheck branch for missing local audio.
+m9b.b rejects AUDIO at the cloud export URL route used by the v4 export workflow.
+m9b.k checks the input exists, builds a named output under Context.getCacheDir(), executes the local FFmpeg path and checks return status plus output existence and size.
+vja.S = MP3, vja.T = WAV, vja.U = OGG. f97.i passes only S and T for the inspected audio format chooser.
+Local engine branches: WAV -ac 1 -ar 16000 -c:a pcm_s16le; MP3 -ac 1 -ar 16000 -c:a libmp3lame -qscale:a 0; OGG -ac 1 -ar 48000 -strict experimental -c:a opus.
+
+Mac replay with an FFmpeg-generated 48 kHz stereo WAV, verified by ffprobe:
+  input codec pcm_s16le, 48000 Hz, 2 channels
+  WAV codec pcm_s16le, 16000 Hz, 1 channel
+  MP3 codec mp3, 16000 Hz, 1 channel
+  OGG codec opus, 48000 Hz, 1 channel
+
+No Plaud recording, account, Android runtime, cloud traffic, or actual export was used.

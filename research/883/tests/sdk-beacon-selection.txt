@@ -1,0 +1,11 @@
+Plaud iOS sample bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+Actual version predicate and device selection; no UIKit, Core Location or BLE.
+V1.1.6 -> waiting placeholder eligible: false
+1.6.0 -> waiting placeholder eligible: false
+V1.7 -> waiting placeholder eligible: false
+V1.7.0 -> waiting placeholder eligible: true
+T1.7.0 -> waiting placeholder eligible: true
+V1.10.0 -> waiting placeholder eligible: true
+active A -> A, F, E, D
+active none -> F, E, D, C
+active none -> 

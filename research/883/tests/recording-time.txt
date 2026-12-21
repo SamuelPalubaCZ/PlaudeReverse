@@ -1,0 +1,4 @@
+PASS: Bounce ignores invalid start fields and keeps its first anchor across a pause
+OBSERVED: Bounce library takes ID 0 as 1970 and accepts a future ID as creation time
+OBSERVED: PLAUD's iOS template anchors a zero resume timestamp at 1970
+Simulated timestamps only; no recorder, clock change, network or real recording used.

@@ -1,0 +1,27 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: ordinary connection capability and partial-file retry policy.
+
+AudioSyncSession.currentWifiResumeSupport uses the available BLE capability
+snapshot first. Values from snapshots are retained in a ConcurrentHashMap
+under the serial. With no available snapshot it reads the entry for the
+session serial. With neither source available it returns false.
+The normal transport interfaces cr3 and gpw expose getWifiResumeSupport;
+the setting comes from a device capability and defaults to false when the
+information is missing. This decision does not compare the three-digit
+serial prefix or the firmware version.
+AudioSyncResumePolicy.shouldFullRewipe returns false with advertised support.
+Otherwise it returns true for WIFI or when the supplied per-item retry
+counter exceeds 1. session.a.p supplies the queue entry's retry counter
+and current transport, and invokes the policy on entry. session.a.g also
+calls it on the failure path. This decision is not a storage acknowledgment.
+
+Synthetic branch replay (counter, transport, advertised support -> reset):
+  0 WIFI false -> true
+  0 BLE  false -> false
+  1 BLE  false -> false
+  2 BLE  false -> true
+  2 WIFI true  -> false
+  2 BLE  true  -> false
+No partial recording, credentials, actual device capabilities, or transport
+switch were used. This is a local model of the branch, not an Android run.

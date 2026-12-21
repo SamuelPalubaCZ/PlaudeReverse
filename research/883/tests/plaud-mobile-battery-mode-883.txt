@@ -1,0 +1,31 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK apkanalyzer dex code of am8, a5s, w28, al3, pg8,
+and ce8, plus resource name resolution in public.xml and strings.xml.
+
+am8.b is serialized as serialNumber. Its i() getter returns b.
+w28.f calls a5s.u0(serialNumber, "883", false), which calls String.startsWith.
+From w28.f :goto_97..:goto_bf and the propagation into w28.k:
+  switch visible = (prefix883 || (category == lc9.S && version >= 0x10100))
+                   && currentMode != DEFAULT
+  Adaptive row = prefix883 || (category == lc9.S && version >= 0x10300)
+  The row is shown only when the switch itself is visible.
+w28.k loads battery_enhance_tag, battery_endurance_tag and conditionally
+battery_smart_tag. SMART is the enum displayed as Adaptive.
+The resources battery_endurance_tips_pro and battery_smart_tips_pro claim
+up to 55.5 and 35.5 hours of continuous recording respectively, plus 60 days
+standby. Resource copy is not a measured runtime result.
+pg8 submits the requested mode through ce8.A and uses the returned mode
+when the operation succeeds rather than updating the state optimistically.
+Direct method references in this build confirm internal SDK getBatteryMode,
+setBatteryMode, getBatteryModeExt and setBatteryModeExt. The presence of both
+pairs does not assign the Ext pair to 883 or the stored setting to active
+microphones.
+
+Manual evaluation of the UI branch, with synthetic inputs only:
+  starts 883 / any category / 0x10106 / ENHANCE -> switch yes, Adaptive yes
+  starts 883 / any category / 0x10106 / DEFAULT -> switch no, Adaptive hidden
+  other prefix / lc9.S / 0x10106 / ENHANCE -> switch yes, Adaptive hidden
+  other prefix / lc9.S / 0x10300 / ENHANCE -> switch yes, Adaptive yes
+No physical device was changed or tested. The synthetic version integer is
+not an assertion that the owner's display version uses this integer.

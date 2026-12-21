@@ -1,0 +1,2 @@
+Bez příznaku: wifiFastTransfer=false
+S příznakem: wifiFastTransfer=true

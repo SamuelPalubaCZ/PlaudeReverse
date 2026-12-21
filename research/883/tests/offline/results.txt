@@ -1,0 +1,49 @@
+HeaderTest
+JUnit version 4.13.2
+........
+Time: 0.049
+
+OK (8 tests)
+
+de.offscribe.core.plaud.List22Test
+JUnit version 4.13.2
+..
+Time: 0.046
+
+OK (2 tests)
+
+de.offscribe.core.plaud.Download22Test
+JUnit version 4.13.2
+...
+Time: 0.212
+
+OK (3 tests)
+
+de.offscribe.core.plaud.PlaudStatusTest
+JUnit version 4.13.2
+.....
+Time: 0.052
+
+OK (5 tests)
+
+de.offscribe.core.plaud.RecordingClockTest
+JUnit version 4.13.2
+........
+Time: 0.053
+
+OK (8 tests)
+
+de.offscribe.core.plaud.TransferFollowerTest
+JUnit version 4.13.2
+.........
+Time: 0.019
+
+OK (9 tests)
+
+de.offscribe.core.plaud.DownloadTrackerTest
+JUnit version 4.13.2
+....
+Time: 0.203
+
+OK (4 tests)
+

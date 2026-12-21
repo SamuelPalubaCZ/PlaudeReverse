@@ -1,0 +1,17 @@
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+MainActivity launchMode numeric value: 2
+Manifest action android.hardware.usb.action.USB_DEVICE_ATTACHED
+Manifest action android.hardware.usb.action.USB_DEVICE_DETACHED
+Manifest action android.intent.action.SEND
+  MIME */*
+Manifest action android.intent.action.SEND_MULTIPLE
+  MIME */*
+Whole MainActivity USB class and action literals: 0
+onCreate calls superclass: True
+onCreate calls file-share routing: True
+onCreate checks/directly calls USB: False
+onNewIntent calls superclass: True
+onNewIntent calls file-share routing: True
+onNewIntent checks/directly calls USB: False
+Inherited onNewIntent calls Android Activity and dispatches to generic on-new-intent listeners: True
+Confirmed selected paths with APK DEX disassembly. Higher-level decompilation emitted warnings.

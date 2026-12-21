@@ -1,0 +1,32 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: supported local conversion from already accessible audio.
+DEX: m9b.k builds the WAV and MP3 FFmpeg commands, passing one audio input.
+No explicit metadata injection, metadata mapping, chapter mapping, or
+secondary highlight input in the inspected command assembly. There is also
+an explicit raw mono 16 kHz PCM input option. Result checking tests FFmpeg
+status and nonempty output before returning a path, not metadata retention.
+
+Independent Mac reproduction with FFmpeg and ffprobe 9.0.2:
+  Generate a two-second 16 kHz sine with 16-bit PCM in Matroska.
+  Add global title, artist, comment, date=2001-02-03,
+  creation_time=2001-02-03T04:05:06Z and a chapter from 250 to 900 ms
+  titled Synthetic chapter marker using FFMETADATA1. Produce a raw PCM
+  version with -f s16le stripped of container metadata.
+  WAV output options: -ac 1 -ar 16000 -c:a pcm_s16le
+  MP3 output options: -ac 1 -ar 16000 -c:a libmp3lame -qscale:a 0
+  Raw PCM input options: -f s16le -ar 16000 -ac 1
+
+Assertions from ffprobe -show_format -show_chapters:
+  Input Matroska                     date yes  creation_time yes  chapter yes
+  WAV from Matroska                  date yes  creation_time no   chapter no
+  MP3 from Matroska                  date yes  creation_time no   chapter yes
+  WAV from raw PCM                   date no   creation_time no   chapter no
+  MP3 from raw PCM                   date no   creation_time no   chapter no
+  Both outputs from Matroska also expose title, artist and comment.
+  The MP3 chapter keeps title and 250 ms start, with 900 ms end.
+  The outputs from raw PCM had only the encoder container tag.
+
+The desktop experiment does not identify the physical phone input prior
+to export, its exact embedded FFmpeg build, or whether original Plaud
+highlights happen to reside in any actual media container.

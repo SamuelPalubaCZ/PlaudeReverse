@@ -1,0 +1,7 @@
+App build: 4.5.0
+Bundled diagnostic module: simulateOfflineService-ffidFNPV.js
+Bluetooth purpose description present: True
+Packaged application JavaScript indicators: {"navigator.bluetooth": 0, "requestLEScan": 0, "select-bluetooth-device": 0, "select-usb-device": 0, "navigator.usb": 0, "navigator.serial": 0, "CoreBluetooth": 0, "getUserMedia": 3}
+PASS Diagnostic source covers the default Chromium session and the API sessions
+PASS Synthetic external HTTPS and WSS requests are blocked
+PASS Synthetic loopback requests are allowed

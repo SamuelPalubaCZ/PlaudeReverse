@@ -1,0 +1,19 @@
+native: 7be0b9bbcaa68eeff1345ac375533aefd4ac7dd3622cea24893c6d17888e7bf8, 20 JNI libraries
+  ABIs: arm64-v8a, armeabi-v7a, x86, x86_64
+flutter: 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce, 20 JNI libraries
+  ABIs: arm64-v8a, armeabi-v7a, x86, x86_64
+react-native: 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce, 20 JNI libraries
+  ABIs: arm64-v8a, armeabi-v7a, x86, x86_64
+capacitor: 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce, 20 JNI libraries
+  ABIs: arm64-v8a, armeabi-v7a, x86, x86_64
+flutter vs native: 16/20 identical JNI library bytes
+react-native vs native: 16/20 identical JNI library bytes
+capacitor vs native: 16/20 identical JNI library bytes
+Inspected 24 distinct ELF binaries.
+Direct dependencies: libc.so, libdl.so, liblog.so, libm.so, libopus.so, libstdc++.so
+USB-specific dependency / symbol / literal matches: []
+Generic imported ioctl: []
+Static inventory. No native binary was executed and no USB hardware was connected.
+Different native/wrapper entries: jni/arm64-v8a/liblame.so, jni/armeabi-v7a/liblame.so, jni/x86/liblame.so, jni/x86_64/liblame.so
+native AAR manifest: no USB host/accessory feature or attach event.
+wrapper AAR manifest: no USB host/accessory feature or attach event.

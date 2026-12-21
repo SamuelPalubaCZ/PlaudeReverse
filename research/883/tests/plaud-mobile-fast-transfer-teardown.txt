@@ -1,0 +1,22 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK apkanalyzer DEX disassembly. Ordinary transfer
+session lifetime only; no physical Wi-Fi or BLE transfer.
+
+krw.n0 and wrw.invokeSuspend call AudioSyncWifiTransfer.end(Runnable).
+The coroutine form of end requests HOST termination and waits for Ended.
+c0.e resolves HOST end before Wi-Fi connection as Cancelled, and after
+Connected as Finished. A replacement request is Superseded, and a lost live
+Wi-Fi link becomes Failed(LinkLost). The Connected exit publishes Ending,
+waits for teardown through b0.m, then publishes Ended with the selected
+result. Finished reflects why the session ended, not the file commit.
+x79.keepsBleConnectedDuringWifi -> lc9$a.c -> vs2.c0 returns true for
+NOTE_PRO (lc9.S), which covers 883. The stock host returns a non-null
+Boolean for that mapped model. This is the client's expectation, not a radio
+trace proving that a specific device maintains the link.
+b0.l runs teardown and clears the transfer session before b0.j requests
+discovery using WIFI_TEARDOWN_RECHECK. b0.j waits for connection settling,
+checks the discovery generation, and retries FetchFailed only up to the
+configured attempt count. q13 and s13 resume the sync loop after cleanup.
+This does not prove a specific file was queued, resumed at the same offset,
+or later committed. See the separate file commit evidence.

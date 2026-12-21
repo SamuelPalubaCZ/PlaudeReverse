@@ -1,0 +1,4 @@
+PASS iOS template: battery events replace the level; a power-only event preserves charging status
+OBSERVED iOS template: a queued update is applied to the newly selected device in the fixture
+PASS Bounce: battery events replace the level; a power-only event preserves charging status
+OBSERVED Bounce: a queued update is applied to the newly selected device in the fixture

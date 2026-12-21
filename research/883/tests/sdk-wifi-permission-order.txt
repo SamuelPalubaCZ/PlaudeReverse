@@ -1,0 +1,3 @@
+PASS: denied location leaves the template's BLE transfer alone; Bounce stops BLE first
+PASS: the initial prompt also preserves BLE only in the template
+PASS: disabled Bounce build stops before touching BLE; authorization otherwise allows both to request Wi-Fi

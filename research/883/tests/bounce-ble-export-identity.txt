@@ -1,0 +1,5 @@
+Pinned Bounce 2412335dfa0a8eae618d5d536e0f78621cdf6976, original export and cancellation methods.
+Synthetic SDK and store, genuine DispatchQueue.main, recorder deletion disabled.
+Late synthetic completion after stop: recorded session 101 and switched idle to completed
+Late synthetic completion after restart: session 202 received the path for 201 and ignored its own completion
+Late synthetic error after restart: cleared session 302 and ignored its following completion

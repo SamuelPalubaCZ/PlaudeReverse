@@ -1,0 +1,7 @@
+Plaud Embedded Android template bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+Kotlin/JVM replay of application bookkeeping with no SDK binary, radio, cloud or installation.
+
+PASS immediate device-disconnected failure reaches the sheet but is not rendered
+PASS immediate no-update result is ignored and leaves dismissal blocked
+PASS download failure after an active state is rendered and permits dismissal
+PASS a reconstructed sheet ignores a replayed completion if no active phase is received

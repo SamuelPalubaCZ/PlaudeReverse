@@ -1,0 +1,7 @@
+Android Plaud Mobile 4.7.0 (1401) SHA256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Device projection: 883 and 881 => NOTE_PRO enum; 888 => NOTE enum.
+Device details d6a.e: NOTE_PRO => case 4, no t39 row; NOTE => case 1 with conditional t39 row constructors.
+t39 mode 0 => Access via USB; mode 1 => RAW files. Both NOTE-side rows are gated by the same view-state field named hasFindMyToken.
+Scope: the field's label is not an inference about hardware Find My capability, and the predicate is not a firmware protection test.
+Four DEX tables, direct resource-ID candidate: classes3.dex Lt39; invoke Device_manage_privacy_usb, Device_manage_privacy_usb_tips, Device_manage_recordsetting_rawfiles, Device_manage_recordsetting_rawfilestips
+No phone or recorder started. Public consumer settings route only.

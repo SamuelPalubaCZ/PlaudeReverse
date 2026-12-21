@@ -1,0 +1,90 @@
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+BLE spojení navázáno.
+GATT služby: 000002FD-3C17-D293-8E48-14FE2E4DA212, 15190001-12F4-C226-88ED-2AC5579F2A85, 1804, 180A, 180F, 1910
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD03, vlastnosti 0xc
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD04, vlastnosti 0x10
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD05, vlastnosti 0x1c
+GATT 180F / 2A19, vlastnosti 0x12
+GATT 1910 / B001, vlastnosti 0x2
+GATT 1910 / 2BB1, vlastnosti 0xc
+GATT 1910 / 2BB0, vlastnosti 0x10
+GATT 1910 / B004, vlastnosti 0x20
+GATT 180A / 2A29, vlastnosti 0x2
+GATT 180A / 2A24, vlastnosti 0x2
+GATT 180A / 2A25, vlastnosti 0x2
+GATT 180A / 2A27, vlastnosti 0x2
+GATT 180A / 2A26, vlastnosti 0x2
+GATT 180A / 2A28, vlastnosti 0x2
+GATT 180A / 2A23, vlastnosti 0x2
+GATT 180A / 2A2A, vlastnosti 0x2
+GATT 180A / 2A50, vlastnosti 0x2
+GATT 15190001-12F4-C226-88ED-2AC5579F2A85 / 8E0C0001-1D68-FB92-BF61-48377421680E, vlastnosti 0x28
+GATT 1804 / 2A07, vlastnosti 0x2
+Baterie: 0 %
+Standardní údaj 2A29: 
+Standardní údaj 2A24: 
+Standardní údaj 2A27: 
+Standardní údaj 2A26: 1.0.0
+Standardní údaj 2A28: 
+
+Druhé měření, rozšířená sada standardních čtení
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+BLE spojení navázáno.
+GATT služby: 000002FD-3C17-D293-8E48-14FE2E4DA212, 15190001-12F4-C226-88ED-2AC5579F2A85, 1804, 180A, 180F, 1910
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD03, vlastnosti 0xc
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD04, vlastnosti 0x10
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD05, vlastnosti 0x1c
+GATT 180F / 2A19, vlastnosti 0x12
+GATT 1910 / B001, vlastnosti 0x2
+GATT 1910 / 2BB1, vlastnosti 0xc
+GATT 1910 / 2BB0, vlastnosti 0x10
+GATT 1910 / B004, vlastnosti 0x20
+GATT 180A / 2A29, vlastnosti 0x2
+GATT 180A / 2A24, vlastnosti 0x2
+GATT 180A / 2A25, vlastnosti 0x2
+GATT 180A / 2A27, vlastnosti 0x2
+GATT 180A / 2A26, vlastnosti 0x2
+GATT 180A / 2A28, vlastnosti 0x2
+GATT 180A / 2A23, vlastnosti 0x2
+GATT 180A / 2A2A, vlastnosti 0x2
+GATT 180A / 2A50, vlastnosti 0x2
+GATT 15190001-12F4-C226-88ED-2AC5579F2A85 / 8E0C0001-1D68-FB92-BF61-48377421680E, vlastnosti 0x28
+GATT 1804 / 2A07, vlastnosti 0x2
+Baterie: 0 %
+Standardní údaj 2A29: (prázdný text)
+Standardní údaj 2A24: (prázdný text)
+Standardní údaj 2A27: (prázdný text)
+Standardní údaj 2A26: 1.0.0
+Standardní údaj 2A28: (prázdný text)
+Hlášený výkon vysílače: 4 dBm
+
+Třetí měření, majitel v tomto kroku uvedl 82 %
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+BLE spojení navázáno.
+GATT služby: 000002FD-3C17-D293-8E48-14FE2E4DA212, 15190001-12F4-C226-88ED-2AC5579F2A85, 1804, 180A, 180F, 1910
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD03, vlastnosti 0xc
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD04, vlastnosti 0x10
+GATT 000002FD-3C17-D293-8E48-14FE2E4DA212 / FD05, vlastnosti 0x1c
+GATT 180F / 2A19, vlastnosti 0x12
+GATT 1910 / B001, vlastnosti 0x2
+GATT 1910 / 2BB1, vlastnosti 0xc
+GATT 1910 / 2BB0, vlastnosti 0x10
+GATT 1910 / B004, vlastnosti 0x20
+GATT 180A / 2A29, vlastnosti 0x2
+GATT 180A / 2A24, vlastnosti 0x2
+GATT 180A / 2A25, vlastnosti 0x2
+GATT 180A / 2A27, vlastnosti 0x2
+GATT 180A / 2A26, vlastnosti 0x2
+GATT 180A / 2A28, vlastnosti 0x2
+GATT 180A / 2A23, vlastnosti 0x2
+GATT 180A / 2A2A, vlastnosti 0x2
+GATT 180A / 2A50, vlastnosti 0x2
+GATT 15190001-12F4-C226-88ED-2AC5579F2A85 / 8E0C0001-1D68-FB92-BF61-48377421680E, vlastnosti 0x28
+GATT 1804 / 2A07, vlastnosti 0x2
+Baterie: 0 %
+Standardní údaj 2A29: (prázdný text)
+Standardní údaj 2A24: (prázdný text)
+Standardní údaj 2A27: (prázdný text)
+Standardní údaj 2A26: 1.0.0
+Standardní údaj 2A28: (prázdný text)
+Hlášený výkon vysílače: 4 dBm

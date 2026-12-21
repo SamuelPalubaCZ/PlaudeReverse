@@ -1,0 +1,8 @@
+format,template_builtin_playback,passes_template_transcription_gate
+mp3,true,true
+wav,true,false
+opus,false,true
+pcm,false,false
+ogg,false,true
+unknown,false,true
+(empty),false,true

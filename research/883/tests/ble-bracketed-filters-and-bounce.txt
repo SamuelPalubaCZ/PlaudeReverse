@@ -1,0 +1,66 @@
+Check883.swift compiled with swiftc; built-in self-checks passed.
+Four successive 28 s scans with duplicates requested. No connection or device setting change.
+Start UTC 2026-12-20T15:19:25Z
+27.3
+Window UTC 2026-12-20T15:19:25Z
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 595, z toho 42 bez identifikačních dat výrobce.
+Pozorování BLE: 28 s, 1 odpovídajících identifikátorů periferií, 13 hlášení CoreBluetooth.
+Skupina 1: 13 hlášení, rozsah 12.70–27.63 s, služby [504C], název pro OpenPlod 12, 1910 0, RSSI min -81, medián -70.0, max -69 dBm.
+Okno 0–15 s: 9 odpovídajících hlášení.
+Okno 15–28 s: 4 odpovídajících hlášení.
+Připojitelnost z oznámení: 13 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 13/13. UUID služeb: 504C.
+Hlášení s daty služeb: 0/13. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 12/13.
+Podmínky filtru OpenPlod z oznámení: název 12/13, služba 1910 0/13, alespoň jedna 12/13.
+RSSI při skenu: 13/13 platných hodnot, min -81, medián -70.0, max -69 dBm.
+Tx Power v oznámení: 0/13 platných hodnot, neuváděno.
+Rozestupy hlášení macOS: medián 154 ms, nejdelší 11873 ms; první až poslední hlášení 14926 ms.
+Window UTC 2026-12-20T15:19:53Z
+Bez rozpoznané shody. Výsledek neprůkazný.
+Filtr CoreBluetooth: 1910
+Všechna hlášení: 0, z toho 0 bez identifikačních dat výrobce.
+Pozorování BLE: 28 s, 0 odpovídajících identifikátorů periferií, 0 hlášení CoreBluetooth.
+Okno 0–15 s: 0 odpovídajících hlášení.
+Okno 15–28 s: 0 odpovídajících hlášení.
+Window UTC 2026-12-20T15:20:21Z
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: 504C
+Všechna hlášení: 9, z toho 0 bez identifikačních dat výrobce.
+Pozorování BLE: 28 s, 1 odpovídajících identifikátorů periferií, 9 hlášení CoreBluetooth.
+Skupina 1: 9 hlášení, rozsah 9.36–12.41 s, služby [504C], název pro OpenPlod 9, 1910 0, RSSI min -88, medián -84.0, max -82 dBm.
+Okno 0–15 s: 9 odpovídajících hlášení.
+Okno 15–28 s: 0 odpovídajících hlášení.
+Připojitelnost z oznámení: 9 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 9/9. UUID služeb: 504C.
+Hlášení s daty služeb: 0/9. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 9/9.
+Podmínky filtru OpenPlod z oznámení: název 9/9, služba 1910 0/9, alespoň jedna 9/9.
+RSSI při skenu: 9/9 platných hodnot, min -88, medián -84.0, max -82 dBm.
+Tx Power v oznámení: 0/9 platných hodnot, neuváděno.
+Rozestupy hlášení macOS: medián 306 ms, nejdelší 921 ms; první až poslední hlášení 3054 ms.
+Window UTC 2026-12-20T15:20:49Z
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 573, z toho 38 bez identifikačních dat výrobce.
+Pozorování BLE: 28 s, 2 odpovídajících identifikátorů periferií, 19 hlášení CoreBluetooth.
+Skupina 1: 16 hlášení, rozsah 12.38–15.74 s, služby [504C], název pro OpenPlod 16, 1910 0, RSSI min -88, medián -84.0, max -80 dBm.
+Skupina 2: 3 hlášení, rozsah 20.64–20.64 s, služby [504C], název pro OpenPlod 1, 1910 0, RSSI min -81, medián -81.0, max -81 dBm.
+Okno 0–15 s: 11 odpovídajících hlášení.
+Okno 15–28 s: 8 odpovídajících hlášení.
+Připojitelnost z oznámení: 19 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 19/19. UUID služeb: 504C.
+Hlášení s daty služeb: 0/19. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 17/19.
+Podmínky filtru OpenPlod z oznámení: název 17/19, služba 1910 0/19, alespoň jedna 17/19.
+RSSI při skenu: 19/19 platných hodnot, min -88, medián -82.0, max -80 dBm.
+Tx Power v oznámení: 0/19 platných hodnot, neuváděno.
+End UTC 2026-12-20T15:21:17Z
+
+Bounce callback executed unchanged: no manufacturer data ignored; failed SDK lookup retried; synthetic 883 passed without name or UUID list; repeated announcement after delivery suppressed.
+SDK device parser and OS object registry were test doubles. No iPhone, BLE interaction or recorder authorization.

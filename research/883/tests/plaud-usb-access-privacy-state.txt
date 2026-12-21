@@ -1,0 +1,4 @@
+Android Plaud Mobile 4.7.0 (1401) SHA256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Android settings display the model value isUSBEnabled for the Access via USB row; row construction is conditional. Confirmation and failure are distinct.
+iOS SDK status separately declares privacy and uDisk; Bounce accepts both fields but does not use either in this callback.
+Static documentation and read-side UI checks only; no setting changed, no claim of support or access for 883.

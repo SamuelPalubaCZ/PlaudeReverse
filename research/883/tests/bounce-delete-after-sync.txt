@@ -1,0 +1,7 @@
+app/Bounce/Device/SyncManager.swift · pinned Bounce revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Actual completion methods; local catalogue and both device transports stubbed.
+[Sync] Requesting device-side delete of session 101
+BLE completion, no local file and no library entry -> deletion requested
+Wi-Fi completion, no local file and no library entry -> deletion requested
+automatic deletion disabled -> no additional requests
+Wi-Fi export failed -> count advances, no deletion requested

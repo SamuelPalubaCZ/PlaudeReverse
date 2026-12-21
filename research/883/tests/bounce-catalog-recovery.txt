@@ -1,0 +1,15 @@
+PASS: missing catalog starts empty without a recovery file
+[Store] one-time pre-refactor backup written: library.backup-1797756348.json
+PASS: valid catalog loads and its one-time backup does not rotate on next launch
+[Store] library.json failed to decode — preserved as library.corrupt-1797756348.json
+PASS: corrupt catalog preserved; new catalog is empty and separate media bytes remain
+[Store] one-time pre-refactor backup written: library.backup-1797756348.json
+PASS: restart does not reconstruct catalog entries from preserved catalog or media
+[Store] library.json failed to decode and could not be moved aside (Error Domain=NSCocoaErrorDomain Code=516 "“library.json” couldn’t be moved to “move-fails” because an item with the same name already exists." UserInfo={NSSourceFilePathErrorKey=/tmp/tmpeunuphmd/move-fails/library.json, NSUserStringVariant=(
+    Move
+), NSDestinationFilePath=/tmp/tmpeunuphmd/move-fails/library.corrupt-1797756348.json, NSFilePath=/tmp/tmpeunuphmd/move-fails/library.json, NSURL=file:///tmp/tmpeunuphmd/move-fails/library.json, NSUnderlyingError=0x7a28408120 {Error Domain=NSPOSIXErrorDomain Code=17 "File exists"}}); refusing to save this session to avoid overwriting it
+[Store] one-time pre-refactor backup written: library.backup-1797756348.json
+[Store] save skipped — library failed to decode this launch and is being protected
+PASS: if moving aside fails, startup protects the original from subsequent writes
+[Store] one-time pre-refactor backup failed (“library.json” couldn’t be copied because you don’t have permission to access “read-fails”.); will retry next launch
+PASS: read error takes the missing branch; a later save can replace the catalog

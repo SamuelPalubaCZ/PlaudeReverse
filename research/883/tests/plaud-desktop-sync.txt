@@ -1,0 +1,4 @@
+PASS Folder graph repair chooses one deterministic node for each cycle
+PASS Newly created parent folders are processed before their descendants
+PASS Even 100 percent sent is displayed at 99 until a separate cloud acknowledgment
+PASS A refreshed cloud record clears the upload indicator in the resolver

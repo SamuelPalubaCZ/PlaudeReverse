@@ -1,0 +1,10 @@
+app/Bounce/Transcription/LiveSessionCheckpoint.swift · pinned Bounce revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Actual persistence methods, temporary cache, synthetic text and opaque bytes.
+stored text and PCM position -> restored
+updated prefix AABBCC -> cache AA00CC after append
+missing cache, unchanged size -> cursor 6, cache still missing
+missing cache, new bytes -> full cache rebuilt
+stale paired files removed; equally old audio-only file retained
+existing transcript preserved and its redundant checkpoint removed
+missing target row consumes the recovered preview and removes its disk copy
+checkpoint files are removed before the catalog preview mutation

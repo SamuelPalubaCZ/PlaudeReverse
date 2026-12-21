@@ -1,0 +1,9 @@
+PASS: counts ZIP entries, including same-name recordings, without extracting data
+PASS: reports case and Unicode normalization collisions
+PASS: full CRC verification of the synthetic archive
+PASS: altered member passes inventory but fails the CRC check
+PASS: corruption in the first of two exact-name duplicates also fails verification
+PASS: audio verification reads both duplicate members and separates CRC failure from decoding failure
+PASS: playable, empty, invalid and unsupported media are counted separately without revealing names
+PASS: a text-only archive reports zero decoded audio files
+Synthetic archive only; no Plaud metadata, account, recordings or device used.

@@ -1,0 +1,3 @@
+{"elapsed_ms": 1, "event": "start", "requested_interval_ms": 250, "seconds": 2.0, "time_utc": "2026-12-20T10:44:51.636+00:00"}
+{"counts": {}, "elapsed_ms": 63, "event": "baseline", "time_utc": "2026-12-20T10:44:51.699+00:00"}
+{"changes": 0, "elapsed_ms": 2004, "event": "end", "failures": 0, "reason": "duration", "samples": 8, "time_utc": "2026-12-20T10:44:53.640+00:00"}

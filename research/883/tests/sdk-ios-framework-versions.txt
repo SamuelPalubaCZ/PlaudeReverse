@@ -1,0 +1,20 @@
+native PlaudBleSDK: CFBundleShortVersionString=1.0.18, CFBundleVersion=17, SHA-256=9bc959cbc92b3afaf1f78dfe0fc1200ff971d9444bc5aa494aa39c029a74d036
+native PlaudDeviceBasicSDK: CFBundleShortVersionString=1.0.18, CFBundleVersion=17, SHA-256=9da4fbebef03b2a4b20cfeecbbd60cd11f7877969de3c82160e9e962837799b4
+  model predicate=True, model configuration=True
+native PlaudWiFiSDK: CFBundleShortVersionString=1.0.18, CFBundleVersion=17, SHA-256=d322d99bdc3adf69fe65d70a7278282f2d581c04402d07ba491a1c7695d11861
+Flutter PlaudBleSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=55487f135ef2c33a1cc6433017ca5c4c7df42f1140b82aa860cdace5bb8f3154
+Flutter PlaudDeviceBasicSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=7574af368aee4c22cf92b1747c01e90a2c8ecd2a15e38e22b5d89a0916e0a2f8
+  model predicate=False, model configuration=False
+Flutter PlaudWiFiSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=b468530d7904b358e805da2a2ddfc31cc21a001622a45a61aac6d838086d4698
+React Native PlaudBleSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=55487f135ef2c33a1cc6433017ca5c4c7df42f1140b82aa860cdace5bb8f3154
+React Native PlaudDeviceBasicSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=7574af368aee4c22cf92b1747c01e90a2c8ecd2a15e38e22b5d89a0916e0a2f8
+  model predicate=False, model configuration=False
+React Native PlaudWiFiSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=b468530d7904b358e805da2a2ddfc31cc21a001622a45a61aac6d838086d4698
+Capacitor PlaudBleSDK: CFBundleShortVersionString=?, CFBundleVersion=1, SHA-256=55487f135ef2c33a1cc6433017ca5c4c7df42f1140b82aa860cdace5bb8f3154
+Capacitor PlaudDeviceBasicSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=7574af368aee4c22cf92b1747c01e90a2c8ecd2a15e38e22b5d89a0916e0a2f8
+  model predicate=False, model configuration=False
+Capacitor PlaudWiFiSDK: CFBundleShortVersionString=?, CFBundleVersion=1, SHA-256=b468530d7904b358e805da2a2ddfc31cc21a001622a45a61aac6d838086d4698
+Bounce PlaudBleSDK: CFBundleShortVersionString=?, CFBundleVersion=1, SHA-256=55487f135ef2c33a1cc6433017ca5c4c7df42f1140b82aa860cdace5bb8f3154
+Bounce PlaudDeviceBasicSDK: CFBundleShortVersionString=1.0, CFBundleVersion=1, SHA-256=7574af368aee4c22cf92b1747c01e90a2c8ecd2a15e38e22b5d89a0916e0a2f8
+  model predicate=False, model configuration=False
+Bounce PlaudWiFiSDK: CFBundleShortVersionString=?, CFBundleVersion=1, SHA-256=b468530d7904b358e805da2a2ddfc31cc21a001622a45a61aac6d838086d4698

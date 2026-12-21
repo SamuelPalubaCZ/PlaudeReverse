@@ -1,0 +1,4 @@
+PASS A full disconnect, scan and reconnect completes the sheet
+OBSERVED A duplicate connected event also completes it, without a prior disconnect
+OBSERVED After timeout the sheet returns success from the SDK without reconnecting
+PASS A connected notification does not convert an SDK installation failure into success

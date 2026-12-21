@@ -1,0 +1,17 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: Android SDK apkanalyzer package and direct DEX instructions.
+
+The packaged IBleAgent exposes dedicated getLedStatus / setLedStatus.
+Read: xxi.f -> yw3.E -> s04.invokeSuspend -> IBleAgent.getLedStatus.
+Write: xxi.o -> yw3.y0 -> IBleAgent.setLedStatus. The Android domain
+records an acknowledgment field named isLEDEnabled in its settings entity.
+A packaged diagnostic action explicitly titled LED setting (toggle) calls
+bb8, which reads the current state before sending a toggle to xxi.o.
+The device-detail reset routine also has an LED write path via vm7.m.
+Those observations do not connect LED state to display brightness or timeout.
+The common settings enum separately lists BACK_LIGHT_BRIGHTNESS,
+BACK_LIGHT_TIME and VOICE_PROMPT_BROADCAST. An enum identifies a name in a
+shared SDK. No verified customer Note Pro menu or physical control of
+brightness, timeout, or vibration is established by this inspection.
+No diagnostic setting, recording indicator, or device configuration changed.

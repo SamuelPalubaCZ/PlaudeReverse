@@ -1,0 +1,4 @@
+OK: první syntetický díl má 500002 zvukových rámců
+OK: druhý díl začíná na 18000.072 s; celý soubor má 18002.160 s
+OK: spojený výstup má 108012960 bajtů
+OK: FFmpeg dekódoval celý spojený výstup

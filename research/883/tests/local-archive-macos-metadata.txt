@@ -1,0 +1,29 @@
+macOS 27.3
+Synthetic 1 s WAV with a synthetic extended attribute and filesystem mtime set to 2026-12-20 13:01:53 CET.
+original: WAV bytes identical=True; custom xattr retained=True; mtime=2026-12-20T13:01:53+01:00
+cp: WAV bytes identical=True; custom xattr retained=True; mtime=2026-12-20T15:49:11+01:00
+cp -p: WAV bytes identical=True; custom xattr retained=True; mtime=2026-12-20T13:01:53+01:00
+ditto ZIP then ditto extract: WAV bytes identical=True; custom xattr retained=True; mtime=2026-12-20T13:01:53+01:00
+zip then unzip: WAV bytes identical=True; custom xattr retained=False; mtime=2026-12-20T13:01:53+01:00
+apple.zip: central directory local time=(2026, 12, 20, 13, 1, 54); __MACOSX files=1
+standard.zip: central directory local time=(2026, 12, 20, 13, 1, 54); __MACOSX files=0
+Before correction: ditto ZIP inventory identified two media candidates, audio validation decoded one and reported one decode failure.
+{
+  "files": 2,
+  "by_filename_extension": {
+    "media_candidates": 2
+  },
+  "uncompressed_bytes_declared": 88445,
+  "files_in_subdirectories": 2,
+  "repeated_paths_ignoring_case_and_unicode_normalization": 0,
+  "repeated_leaf_names_ignoring_case_and_unicode_normalization": 0,
+  "zip_crc": "passed",
+  "audio_validation": {
+    "decoded": 1,
+    "empty": 0,
+    "unreadable": 0,
+    "decode_failed": 0,
+    "unsupported": 0,
+    "appledouble_sidecars": 1
+  }
+}

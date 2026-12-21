@@ -1,0 +1,14 @@
+a634fcd00bff7acfb9a7131c081f5c1581ee45297789b24bed4410bc73192672  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/bytes/Bytes.kt
+782b063b0c7cb240b37449b9c2c0911cf7e8c73eac85d62f6d1dbbf2d699e5ab  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/PlaudPackets.kt
+c68292870a5cf48cde185207fa8fd2420de1d105c1861a6772ac46fdfb45551a  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/PlaudResponses.kt
+f443d203b161a2ff958366573652e78627745698140a18810104749d54c73f5c  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/PlaudStatus.kt
+01651184d87fc88b5c25f908f4a63ac16bea0f36eadb58c529e922bc7545daf7  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/DownloadTracker.kt
+900a956391b0191e095b7318cb22e94a260e04b6b5ea48e7fefed8f52fbe6cdc  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/RecordingClock.kt
+81673a64b01771a5877d886149182ea8da19c1892d3ade532362b7afa17612a1  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/plaud/TransferFollower.kt
+5a68695f33d244d9bbf0e0aa2f24684ec7fc3c0e701d403c82430c9161d293b6  maxx1337/offscribe/shared/src/commonTest/kotlin/de/offscribe/core/plaud/PlaudStatusTest.kt
+9eb4223d02f9dc9525668ad22a41afbc2b8956ba787b801f759059027774b048  maxx1337/offscribe/shared/src/commonTest/kotlin/de/offscribe/core/plaud/RecordingClockTest.kt
+b0465b4089e5141f59e26b8c22b465c483c522de112fe5b932ed1ef587d7f10f  maxx1337/offscribe/shared/src/commonTest/kotlin/de/offscribe/core/plaud/TransferFollowerTest.kt
+843ee54ca85a4395d82dc3d36bd1370df9b2ce922ac95c4b1eb6f3362f0910ea  maxx1337/offscribe/shared/src/commonTest/kotlin/de/offscribe/core/plaud/DownloadTrackerTest.kt
+efff22fa8d794f0db02f2f28bdf7d6d9762e5ca4e24b4215a4e8cbb30e5f8131  maxx1337/offscribe/shared/src/commonTest/kotlin/de/offscribe/core/plaud/AssemblersTest.kt
+813411ff012d7e038185cb58460add35a0618685d553888d77d771524708a1c2  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/audio/PlaudAudioFile.kt
+643c3b06b2a98a9399177b2a900af9cc94905ba5db3e266490233e96352a4b55  maxx1337/offscribe/shared/src/commonMain/kotlin/de/offscribe/core/audio/OggValidator.kt

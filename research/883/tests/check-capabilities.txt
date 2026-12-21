@@ -1,0 +1,11 @@
+check_capabilities.py CLI verification on synthetic text only:
+- UTF-8 BOM file and stdin produced identical stdout.
+- Seven allowed Boolean values survived the first feature report.
+- Timeout fallback was a separate typed event.
+- A later simulated connection produced a different row, not a merged value.
+- Duplicate conflicting fields, malformed values and unrelated rows were omitted.
+- Serial-like text, email, recording title, URL, input filename, unknown fields
+  and raw log lines did not appear in output.
+- An empty matching set produced {"events": []}.
+- A missing input file returned 2 and did not reveal its filename in stderr.
+No phone log or physical recorder was used.

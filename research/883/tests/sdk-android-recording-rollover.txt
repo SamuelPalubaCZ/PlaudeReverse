@@ -1,0 +1,6 @@
+PASS Ordered rollover: delayed auto-sync queues the old file while the next session is running
+PASS Late stop clears the new session; auto-sync off refreshes without downloading and ignores a duplicate when idle
+PASS Overlapping list requests: silent mode consumes the active reply; the next reply queues an export
+PASS Silent refresh reports idle during an unfinished export, allowing a second start for the same file
+PASS Android BLE and Wi-Fi can assign different recording dates to the same session
+PASS Android Wi-Fi falls back to the session ID for zero and preserves a previously synced item

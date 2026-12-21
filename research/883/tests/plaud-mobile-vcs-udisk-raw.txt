@@ -1,0 +1,26 @@
+Artifact: ai.plaud.android.plaud 4.7.0 (1401)
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Resources decoded with apkanalyzer; method references verified in DEX disassembly.
+
+VCS correction:
+  zc9.b reads VCS correction label (0x7f1200d3) and explanatory text (0x7f1200d4).
+  zc9.a and mg8 distinguish visibility, setting value and outdated-firmware dialog.
+  fg8.invoke checks the current recording state, U Disk state and a firmware version code threshold of 100.
+  DeviceDetailDomain ce8 calls bridge interface t84; runtime implementation u84
+  delegates to xxi.s, which calls IBleAgent.setVpuCLK and awaits a status.
+  yw3.J directly calls IBleAgent.getVpuCLK. No hardware callback observed.
+
+Microphone gain:
+  q49 stores micGain separately from vcsGain and the USB setting.
+  pg8 checks U Disk before navigating to the setting and initiating an edit.
+  ce8.D rejects integers below 0 or at least 31; valid path awaits a returned numeric value.
+
+U Disk and RAW:
+  v59 stores uDisk. c68.o returns whether the reported state value is 1.
+  pg8.q0 references the U Disk state warning (0x7f1200fa).
+  et8.a references the transfer warning (0x7f120963).
+  t39.invoke uses the RAW settings label and tip (0x7f1200d1 and 0x7f1200d2).
+  q4 invokes getSaveRAWFile; n43 invokes setSaveRAWFile.
+  The RAW resource explicitly refers to Plaud Note. No proof for PN0300.
+
+Scope: static APK verification, no recorder, update, setting change, or USB transfer.

@@ -1,0 +1,18 @@
+Artifact: Plaud Mobile for Android 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Analysis scope: local output durability, host catalog acknowledgment and device file retention. Selected DEX disassembly from apkanalyzer.
+
+Audio sync session result handling:
+  ai.plaud.devicesdk.audiosync.session.a.a calls a.f before scheduling iw2 / AudioSyncHost.commitReady.
+  a.f delegates to the local audio flusher via qw2. A false result returns NotCommitted.
+  a.a separately handles host commit timeout or failure as NotCommitted.
+  a.h branches on the actual Committed result and available transport before calling a.b.
+  a.b / lw2 / kw2 leads to AudioSyncFileCatalog.deleteFile and handles denied and timed-out deletion as distinct outcomes.
+  a.h has a branch retaining the device file if markReady was not committed.
+
+Repeat deletion during device catalog reconciliation:
+  ai.plaud.devicesdk.audiosync.session.w.a compares connected identity with the evaluated recorder.
+  Before scheduling oy2/deleteFile it checks positive source bytes and local size at least that large.
+  Absent local size substitutes zero and does not satisfy this check for positive source bytes.
+
+No runtime test, cloud access, protected-data analysis, recorder connection, or deletion in this check.

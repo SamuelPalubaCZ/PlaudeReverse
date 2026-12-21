@@ -1,0 +1,17 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: DEX class inventory, apkanalyzer disassembly of transport enums, Android hotspot join and selected warning callsite.
+
+AudioSyncTransportKind enum instances: BLE, WIFI.
+AudioSyncLinkKind enum instances: BLE, WIFI, NONE.
+AudioSyncSession directly exposes a Wi-Fi transfer start operation. Wi-Fi state classes distinguish Preparing, OpeningHotspot, Joining, Connected, Ending and Ended.
+Android class z32.joinHotspot delegates joining the recorder hotspot to the app network interface.
+Wi-Fi failure classes distinguish HotspotOpenFailed, JoinFailed, ConnectTimedOut, LinkLost and SessionClosed.
+
+Resource 0x7f120963, device_transfer_active_udisk_body:
+  Resolved in et8.a.
+  Neighboring branches use device_transfer_still_recording, device_transfer_still_updating_body and device_transfer_still_uploading_body.
+  This group belongs to the device move-between-workspaces UI.
+  It is distinct from the DeviceDetail U Disk guard and not evidence for the recorder-audio download queue.
+
+No cable, microphone, accounts, device settings, or transfer performed in this check. Scope does not determine separate USB implementations.

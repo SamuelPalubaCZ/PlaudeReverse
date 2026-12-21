@@ -1,0 +1,8 @@
+Pinned Android OpenPlod d7826e8: source checks passed
+Local model of the two discovery predicates; synthetic serial only; no Android runtime or connection.
+883/V1.1.6/P20 control: Android manufacturer filter=True, callback accepts=True
+883/V1.1.6/P22: Android manufacturer filter=True, callback accepts=False
+P20, different synthetic identity: Android manufacturer filter=False, callback accepts=False
+P22, wrong company ID: Android manufacturer filter=False, callback accepts=False
+Incomplete manufacturer record: Android manufacturer filter=False, callback accepts=False
+Observed P22 is little-endian 16 00 in Check883.swift. No real unit serial, authorization material, or audio used.

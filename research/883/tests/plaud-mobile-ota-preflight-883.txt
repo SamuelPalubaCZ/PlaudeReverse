@@ -1,0 +1,27 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: normal updater UI preflight. No firmware download, transfer, or update.
+
+guj.h (OtaDomainImpl) reports separate CONNECT, CHARGING, STOP_RECORDING
+requirements. It tests BLE CONNECTED or Wi-Fi CONNECTED, BatteryState
+level/isCharging, and the isRecording field returned by vmm.j.
+Without emq.o it requires charging and battery >=20. With emq.o it accepts
+battery >=50, or charging and battery >=20. emq log and state transitions
+identify o as completion of the background BLE transfer, an in-memory
+flag cleared when the device or target changes. This is completion of a
+transfer phase, not confirmation of installed firmware.
+pwj.x0 checks separately for the reported U Disk state through c68.o; a
+positive state logs 1/blocked-udisk and does not start the normal update
+route. Otherwise it calls the preflight via fuj.h and checks unmet.
+zyg.C shows the Pro-specific charging condition when category is NOTE_PRO.
+Preflight list does not itself verify recordings are copied out, the target
+version is available, or update installation will finish.
+
+Synthetic replay (battery, charging, background transfer completed -> pass
+power requirement), not hardware results:
+  19 true false -> false
+  20 true false -> true
+  82 false false -> false
+  49 false true -> false
+  50 false true -> true
+  20 true true -> true

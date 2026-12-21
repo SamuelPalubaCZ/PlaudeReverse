@@ -1,0 +1,48 @@
+JUnit version 4.13.2
+..................................................................................................
+Time: 0.141
+
+OK (98 tests)
+
+Ogg: 151 packets, 3.0 s; WAV: 48000 samples at 16000 Hz
+Truncated Ogg rejected
+reference | SUPPORTED | 883 | 22 | false
+Android and iOS input shapes match
+firmware unspecified | SUPPORTED | 883 | 22 | false
+length 22 | SUPPORTED | 883 | 22 | false
+length 21 | UNKNOWN_FORMAT | null | null | null
+no manufacturer data | NOT_PLAUD | null | null | null
+OpenPlod Android: 883 / P22 rejected
+24 883 1.1.6 22 false
+22 883 1.1.6 22 false
+883 22 true false
+OK 24 883 22
+OK 22 883 22
+OK 24 883 22
+Offscribe changed.ogg rejected
+Offscribe cut.ogg rejected
+Offscribe duplicate.ogg rejected
+Offscribe full.ogg accepted missing=0
+Offscribe gap.ogg accepted missing=1
+Offscribe missingEnd.ogg rejected
+Bridge changed.ogg rejected
+Bridge cut.ogg rejected
+Bridge duplicate.ogg accepted
+Bridge full.ogg accepted
+Bridge gap.ogg accepted
+Bridge missingEnd.ogg accepted
+RecDock changed.ogg raw
+RecDock cut.ogg raw
+RecDock duplicate.ogg raw
+RecDock full.ogg ogg
+RecDock gap.ogg raw
+RecDock missingEnd.ogg raw
+Plaudio changed.ogg rejected
+Plaudio cut.ogg rejected
+Plaudio duplicate.ogg rejected
+Plaudio full.ogg accepted
+FFmpeg full.ogg 48000 samples
+Plaudio gap.ogg rejected
+FFmpeg gap.ogg 32000 samples
+Plaudio missingEnd.ogg rejected
+FFmpeg missingEnd.ogg 47896 samples

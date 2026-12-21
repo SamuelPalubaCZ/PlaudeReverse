@@ -1,0 +1,5 @@
+PASS: microphone set/read requests leave Unknown until a callback
+PASS: the simulated callback accepts raw 0; refresh retains the previous value until a new reply
+PASS: all seven requested preferences appear under one serial without SDK replies
+PASS: Bounce sends 1 for LED on and the literal values 0/5/10/15/30 for power-off
+No BLE connection; no firmware capabilities or accepted values inferred.

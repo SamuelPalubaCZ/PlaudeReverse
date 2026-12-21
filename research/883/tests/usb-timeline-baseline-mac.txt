@@ -1,0 +1,7 @@
+2026-12-20 10:21:59 CET
+USB service baseline: 0
+USB watch: 32 samples, 0 changes, 0 read errors
+Initial USB record count: 0
+Elapsed milliseconds: 8001
+Successful observations: 32
+Only event types: baseline, end, start

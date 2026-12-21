@@ -1,0 +1,5 @@
+PASS: two failed exports count as two processed and yield Completed with no local audio
+PASS: silent refresh exposes placeholders without retrying exports
+PASS: explicit listing queues the unfinished file again
+PASS: completion with a missing path still requests recorder-side deletion
+PASS: stale localPath hides a missing file from retry on a subsequent explicit listing

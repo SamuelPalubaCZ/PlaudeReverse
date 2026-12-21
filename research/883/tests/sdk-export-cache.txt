@@ -1,0 +1,3 @@
+PASS A cache file is readable and the template skips the already synced session
+PASS Removing the cache leaves a stale synced flag and excludes the item from the BLE queue
+PASS An independent local copy survives cache deletion

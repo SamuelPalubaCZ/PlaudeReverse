@@ -1,0 +1,3 @@
+PASS: Offscribe test reader and streaming ASR reader output 16000 frames of mono per second
+PASS: in-phase stereo RMS is 0.215791 and 0.215791
+PASS: opposite-polarity stereo cancels in both readers; left-only RMS is half the in-phase value

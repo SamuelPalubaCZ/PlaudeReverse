@@ -1,0 +1,2 @@
+Synthetic 883 | NotePinS | supported: true
+PASS: All 98 iOS whitelist unit & contract assertions passed.

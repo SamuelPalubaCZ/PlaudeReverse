@@ -1,0 +1,4 @@
+PASS: Prague, 27 March 2027 at 09:00 has one corresponding instant, 08:00 UTC
+PASS: Prague, 28 March 2027 at 02:30 does not occur
+PASS: Prague, 31 October 2027 at 02:30 has two instants, 00:30 and 01:30 UTC
+PASS: fixed 24-hour recurrence produces 10:00 locally after the shift; calendar recurrence stays at 09:00

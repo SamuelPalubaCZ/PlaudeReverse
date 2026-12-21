@@ -1,0 +1,14 @@
+Artifact: Plaud Mobile 4.7.0 (1401), Android app ai.plaud.android.plaud, target SDK 36
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Manifest inspection: apkanalyzer manifest print
+Framework FileProvider configuration: androidx.core.content.FileProvider
+Provider exported: false
+Provider grants temporary URI permissions: true
+Resource: xml/file_paths (res/8K.xml), decoded with apkanalyzer resources xml
+Only configured path: external-cache-path name=externalcache path=.
+Literal ASCII hits in classes.dex, classes2.dex, classes3.dex, classes4.dex:
+android.intent.action.OPEN_DOCUMENT: 0, 0, 1, 0
+android.intent.action.CREATE_DOCUMENT: 0, 0, 0, 0
+android.intent.extra.LOCAL_ONLY: 0, 0, 0, 0
+Literal scanning cannot establish runtime calls or which provider a particular feature uses.
+No handset, external playback, storage modification, or recorder connection in this check.

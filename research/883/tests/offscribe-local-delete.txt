@@ -1,0 +1,2 @@
+PASS: local deletion removes the directory and normally persists the exclusion for the next run
+PASS: local deletion succeeds even when the exclusion file cannot be written; after restart the exclusion is absent

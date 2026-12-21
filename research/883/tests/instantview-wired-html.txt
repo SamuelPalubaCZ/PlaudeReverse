@@ -1,0 +1,9 @@
+2026-12-20T12:44:35+00:00
+URL: https://www.plaud.ai/pages/plaud-note-pro-ui
+HTML SHA-256: 1343d254ef870206a06fc5514d3333fa287c8c8948c031af155f30d1bcb4f911
+Parsed labels and image references after heading File Transfer and before Firmware Update:
+Bluetooth Transfer: https://www.plaud.ai/cdn/shop/files/Transfer-ble.webp?v=1765790098&width=768
+Wi-Fi Transfer: https://www.plaud.ai/cdn/shop/files/Transfer-wifi.webp?v=1765790098&width=768
+Wired Transfer: https://www.plaud.ai/cdn/shop/files/Transfer-wired.webp?v=1765790099&width=768
+Wired asset response in a separate check: HTTP 200, image/gif, 144335 bytes.
+No device connection or recorder observation.

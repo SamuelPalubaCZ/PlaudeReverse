@@ -1,0 +1,2 @@
+PASS OpenPlod converted a local Ogg file and returned Czech transcript segments
+{"phases":["converting","transcribing"],"model":"small","duration":9.36,"text":"Tento krátký záznam ověřuje přepis češtiny. Zítra dopoledne zavoláme technikovy. Magnetický kabel dorazí ve čtvrtek."}

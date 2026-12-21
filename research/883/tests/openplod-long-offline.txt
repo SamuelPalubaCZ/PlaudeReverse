@@ -1,0 +1,5 @@
+PASS Local process stopped after saving its first completed chunk
+PASS Fresh process transcribed only the second chunk and restored its absolute times
+0–3 První část uzavírá z koušku přepisu.
+8–13.99 Magnetický kabel dorazí ve čtvrtek.
+PASS A segment crossing the join without word times loses its unique trailing words

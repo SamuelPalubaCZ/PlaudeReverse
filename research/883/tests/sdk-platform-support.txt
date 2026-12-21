@@ -1,0 +1,63 @@
+iOS PlaudBleSDK: arm64; Mach-O platform 2; minimum 14.0
+iOS PlaudDeviceBasicSDK: arm64; Mach-O platform 2; minimum 13.0
+iOS PlaudWiFiSDK: arm64; Mach-O platform 2; minimum 14.0
+Flutter XCFramework entries:
+  PlaudBleSDK: ios device arm64
+  PlaudDeviceBasicSDK: ios device arm64
+  PlaudWiFiSDK: ios device arm64
+React Native XCFramework entries:
+  PlaudBleSDK: ios device arm64
+  PlaudDeviceBasicSDK: ios device arm64
+  PlaudWiFiSDK: ios device arm64
+Capacitor XCFramework entries:
+  PlaudBleSDK: ios device arm64
+  PlaudDeviceBasicSDK: ios device arm64
+  PlaudWiFiSDK: ios device arm64
+link arm64-apple-ios14.0: success
+link arm64-apple-ios14.0-simulator: rejected platform mismatch
+link arm64-apple-macos14.0: rejected platform mismatch
+link arm64-apple-ios14.0-macabi: rejected platform mismatch
+Android native: SHA-256 7be0b9bbcaa68eeff1345ac375533aefd4ac7dd3622cea24893c6d17888e7bf8
+  jni/arm64-v8a/libjni_ogg.so: minimum LOAD alignment 16384
+  jni/arm64-v8a/liblame.so: minimum LOAD alignment 4096
+  jni/arm64-v8a/libopus.so: minimum LOAD alignment 65536
+  jni/arm64-v8a/libopusJni.so: minimum LOAD alignment 16384
+  jni/arm64-v8a/libtnt_ble_utils.so: minimum LOAD alignment 16384
+  jni/armeabi-v7a/libjni_ogg.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/liblame.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libopus.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libopusJni.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libtnt_ble_utils.so: minimum LOAD alignment 4096
+  jni/x86/libjni_ogg.so: minimum LOAD alignment 4096
+  jni/x86/liblame.so: minimum LOAD alignment 4096
+  jni/x86/libopus.so: minimum LOAD alignment 4096
+  jni/x86/libopusJni.so: minimum LOAD alignment 4096
+  jni/x86/libtnt_ble_utils.so: minimum LOAD alignment 4096
+  jni/x86_64/libjni_ogg.so: minimum LOAD alignment 16384
+  jni/x86_64/liblame.so: minimum LOAD alignment 4096
+  jni/x86_64/libopus.so: minimum LOAD alignment 4096
+  jni/x86_64/libopusJni.so: minimum LOAD alignment 16384
+  jni/x86_64/libtnt_ble_utils.so: minimum LOAD alignment 16384
+Android Flutter: SHA-256 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce
+  jni/arm64-v8a/libjni_ogg.so: minimum LOAD alignment 16384
+  jni/arm64-v8a/liblame.so: minimum LOAD alignment 4096
+  jni/arm64-v8a/libopus.so: minimum LOAD alignment 65536
+  jni/arm64-v8a/libopusJni.so: minimum LOAD alignment 16384
+  jni/arm64-v8a/libtnt_ble_utils.so: minimum LOAD alignment 16384
+  jni/armeabi-v7a/libjni_ogg.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/liblame.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libopus.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libopusJni.so: minimum LOAD alignment 4096
+  jni/armeabi-v7a/libtnt_ble_utils.so: minimum LOAD alignment 4096
+  jni/x86/libjni_ogg.so: minimum LOAD alignment 4096
+  jni/x86/liblame.so: minimum LOAD alignment 4096
+  jni/x86/libopus.so: minimum LOAD alignment 4096
+  jni/x86/libopusJni.so: minimum LOAD alignment 4096
+  jni/x86/libtnt_ble_utils.so: minimum LOAD alignment 4096
+  jni/x86_64/libjni_ogg.so: minimum LOAD alignment 16384
+  jni/x86_64/liblame.so: minimum LOAD alignment 4096
+  jni/x86_64/libopus.so: minimum LOAD alignment 4096
+  jni/x86_64/libopusJni.so: minimum LOAD alignment 16384
+  jni/x86_64/libtnt_ble_utils.so: minimum LOAD alignment 16384
+Android React Native: SHA-256 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce
+Android Capacitor: SHA-256 041a6f8814d350dbc8bcd4a515487136529bb8bb4368fc88c9b36c9a386aedce

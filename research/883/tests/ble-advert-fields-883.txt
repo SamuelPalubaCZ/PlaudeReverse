@@ -1,0 +1,8 @@
+2026-12-20 10:11:49 CET
+OK: kontroly profilu a 4 syntetické kontroly PnP ID
+OK: 8 syntetických kontrol RSSI, vysílacího výkonu a mediánu
+OK: 4 syntetické kontroly připojitelnosti a samostatných polí oznámení
+Bez rozpoznané shody. Výsledek neprůkazný.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 340, z toho 32 bez identifikačních dat výrobce.
+Pozorování BLE: 18 s, 0 odpovídajících vysílačů, 0 hlášení CoreBluetooth.

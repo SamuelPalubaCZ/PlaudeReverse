@@ -1,0 +1,6 @@
+Bez rozpoznané shody. Výsledek neprůkazný.
+Filtr CoreBluetooth: 1910
+Pozorování BLE: 18 s, 0 odpovídajících vysílačů, 0 hlášení CoreBluetooth, z toho 0 připojitelných.
+Bez rozpoznané shody. Výsledek neprůkazný.
+Filtr CoreBluetooth: 504C
+Pozorování BLE: 18 s, 0 odpovídajících vysílačů, 0 hlášení CoreBluetooth, z toho 0 připojitelných.

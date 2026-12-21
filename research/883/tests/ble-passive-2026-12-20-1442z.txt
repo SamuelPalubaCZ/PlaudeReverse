@@ -1,0 +1,20 @@
+Start UTC: 2026-12-20T14:42:32Z
+End UTC:   2026-12-20T14:43:17Z
+Host: macOS 27.3 (26C5056a)
+Command: Check883.swift compiled with swiftc, --observe --observe-seconds 45
+Self-checks for profile, PnP ID, RSSI, advertisement fields, scan matching
+and arrival timing passed before observation.
+
+Target advertisement profile: 883 / V1.1.6 / P22.
+CoreBluetooth: no service filter, duplicates requested. 852 reports total,
+51 without manufacturer data. 28 target reports under one CoreBluetooth
+peripheral identifier. All 28 marked connectable and exposed service 504C.
+Service 1910 was never advertised; 27 reports supplied a local name matching
+the OpenPlod name test. No service data, overflow UUID, solicited UUID or
+advertised Tx power in the matching reports.
+Target reports per 15-second window: 15 / 10 / 3.
+First arrival 2.19 s, last arrival 30.28 s, longest internal gap 21.990 s,
+median internal gap 2 ms. RSSI min -80, median -78.5, max -72 dBm.
+Values refer to macOS callback delivery, not over-the-air interval or range.
+No connection, change to device settings, or attribution of ownership.
+The physical location and recorder display/charging state were unobserved.

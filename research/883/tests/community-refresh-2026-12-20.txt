@@ -1,0 +1,28 @@
+nt-plaud 528537566d83f41f77c9f81278a32a7f110995fe
+Upstream unit tests with mocked cloud, ASR and summary, synthetic fixtures only.
+test_extract_short_summary (test_plaud_sync.HelpersTest.test_extract_short_summary) ... ok
+test_normalize_whisper_json (test_plaud_sync.HelpersTest.test_normalize_whisper_json) ... ok
+test_parse_duration_formats (test_plaud_sync.HelpersTest.test_parse_duration_formats) ... ok
+test_split_chunks_preserves_lines_and_splits_overlong (test_plaud_sync.HelpersTest.test_split_chunks_preserves_lines_and_splits_overlong) ... ok
+test_auth_error_records_failure_in_status (test_plaud_sync.PipelineTest.test_auth_error_records_failure_in_status) ... ok
+test_config_load_from_json (test_plaud_sync.PipelineTest.test_config_load_from_json) ... ok
+test_end_to_end_pipeline_is_idempotent (test_plaud_sync.PipelineTest.test_end_to_end_pipeline_is_idempotent) ... ok
+test_stale_lock_is_recovered (test_plaud_sync.PipelineTest.test_stale_lock_is_recovered) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.017s
+
+OK
+
+OpenPlod checkpoint d7826e87a842e6f16913816a4a5978b4cb3bec41
+Windows autobuild patch 0001 from 2fb25f2897db49c23cb00b5305c86f6b31efd725; file-level tests on Mac.
+bun test v1.3.14 (d1632b29)
+
+src/sync/plaud-checkpoint.test.ts:
+(pass) checkpoint keeps prefix, truncates unconfirmed tail and appends each byte once [9.07ms]
+(pass) checkpoint starts a fresh download and writes each chunk at its offset [1.32ms]
+
+ 2 pass
+ 0 fail
+ 3 expect() calls
+Ran 2 tests across 1 file. [142.00ms]

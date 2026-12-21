@@ -1,0 +1,13 @@
+official iOS SDK v1.1.8 read/write 0=off, 1=on; callback; Chinese comment says start after unplugging charger
+official iOS SDK v1.1.9 read/write 0=off, 1=on; callback; Chinese comment says start after unplugging charger
+official iOS SDK v1.1.10 read/write 0=off, 1=on; callback; Chinese comment says start after unplugging charger
+Bounce embedded SDK 2412335: read/write 0=off, 1=on; callback; Chinese comment says start after unplugging charger
+Plaud-AI/plaud-sdk-public: 84 application-language files, no literal use of named setter/getter.
+Plaud-AI/embedded-capacitor: 26 application-language files, no literal use of named setter/getter.
+Plaud-AI/embedded-flutter: 21 application-language files, no literal use of named setter/getter.
+Plaud-AI/embedded-react-native: 30 application-language files, no literal use of named setter/getter.
+leo-6C656F/Bounce-App: 153 application-language files, no literal use of named setter/getter.
+maxx1337/offscribe: 246 application-language files, no literal use of named setter/getter.
+roopen219/plaude-archiver: 11 application-language files, no literal use of named setter/getter.
+Android stock 4.7.0 (1401): two rendering paths reference the separate warning that an existing recording carries on after Bluetooth disconnect.
+No authenticated session, recording start, setting write, cable or physical event tested.

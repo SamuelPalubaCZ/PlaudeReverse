@@ -1,0 +1,9 @@
+2026-12-20T09:17:42Z
+RemiPelloux/OpenPlod d7826e87a842e6f16913816a4a5978b4cb3bec41
+maxx1337/offscribe 5bb1010e7981bb061500beac0dbacb26d5db60dc
+leo-6C656F/Bounce-App 2412335dfa0a8eae618d5d536e0f78621cdf6976
+roopen219/plaude-archiver e87f34536623b204a60296057e53d7747ac1e0d3
+YannChemin/plaud-fetch 0ad8ef7b95c18fb5fc8daea7e6b27f9b148fd727
+Plaud-AI/plaud-sdk-public bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+bloodf/velum c67d77ab898601dff98168db04a849431b68b454
+Shawn-TKD/plaud-direct-pc-research c093c85d0f5b0cf20fdbee12e8bc27b83cf28c2f

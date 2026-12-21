@@ -1,0 +1,38 @@
+URL,nadpis,znaků,obsahuje 883,obsahuje 1.1.6,protocol do 8 znaků před 22
+https://docs.plaud.ai/overview.md,Platform Overview,1913,False,False,False
+https://docs.plaud.ai/plaud-embedded/overview.md,Plaud Embedded Overview,7252,False,False,False
+https://docs.plaud.ai/plaud-embedded/devices.md,Plaud Devices,2252,False,False,False
+https://docs.plaud.ai/plaud-embedded/quickstart.md,Quickstart,3168,False,False,False
+https://docs.plaud.ai/plaud-embedded/how-plaud-embedded-works.md,How Plaud Embedded Works,9896,False,False,False
+https://docs.plaud.ai/plaud-embedded/ios-sdk.md,iOS SDK,39212,False,False,False
+https://docs.plaud.ai/plaud-embedded/advanced-ios-sdk.md,Low-Level iOS SDK Methods,23230,False,False,False
+https://docs.plaud.ai/plaud-embedded/android-sdk.md,Android SDK,39368,False,False,False
+https://docs.plaud.ai/plaud-embedded/advanced-android-sdk.md,Low-Level Android SDK Methods,19228,False,False,False
+https://docs.plaud.ai/plaud-embedded/api-playground.md,bez H1,36246,False,True,False
+https://docs.plaud.ai/plaud-embedded/auth-api-overview.md,Authentication APIs,3431,False,False,False
+https://docs.plaud.ai/api-reference/authentication-api/get-partner-token.md,Get Partner Token,3053,False,False,False
+https://docs.plaud.ai/api-reference/authentication-api/refresh-partner-token.md,Refresh Partner Token,3449,False,False,False
+https://docs.plaud.ai/api-reference/authentication-api/get-user-token.md,Get User Token,3375,False,False,False
+https://docs.plaud.ai/plaud-embedded/device-binding-api-overview.md,Device Binding APIs,6192,False,False,False
+https://docs.plaud.ai/api-reference/device-binding-api/bind-device.md,Bind Device,4592,False,False,False
+https://docs.plaud.ai/api-reference/device-binding-api/unbind-device.md,Unbind Device,4404,False,False,False
+https://docs.plaud.ai/api-reference/device-binding-api/get-device-binding.md,Get Device Binding,4883,False,False,False
+https://docs.plaud.ai/plaud-embedded/file-api-overview.md,File Upload API,5066,False,False,False
+https://docs.plaud.ai/api-reference/file-upload-api/generate-presigned-upload-urls.md,Generate Presigned Upload URLs,6141,False,False,False
+https://docs.plaud.ai/api-reference/file-upload-api/complete-multipart-upload.md,Complete Multipart Upload,6119,False,False,False
+https://docs.plaud.ai/plaud-embedded/transcription-api-overview.md,Transcription API,4344,False,False,False
+https://docs.plaud.ai/api-reference/transcription-api/submit-audio-for-transcription.md,Submit Audio for Transcription,5968,False,False,False
+https://docs.plaud.ai/api-reference/transcription-api/get-transcription-task.md,Get Transcription Task,5628,False,False,False
+https://docs.plaud.ai/plaud-embedded/ios-starter-app.md,iOS Starter App,9733,False,False,False
+https://docs.plaud.ai/plaud-embedded/android-starter-app.md,Android Starter App,9412,False,False,False
+https://docs.plaud.ai/plaud-embedded/react-native.md,Using React Native,7850,False,False,False
+https://docs.plaud.ai/plaud-embedded/flutter.md,Using Flutter,7949,False,False,False
+https://docs.plaud.ai/plaud-embedded/web-app-wrapper.md,Web App to Mobile App,11826,False,False,False
+https://docs.plaud.ai/plaud-embedded/background-syncs.md,Background Syncs,9889,False,False,False
+https://docs.plaud.ai/plaud-embedded/billing.md,Billing,3514,False,False,False
+https://docs.plaud.ai/plaud-embedded/data-retention.md,Data Retention,2749,False,False,False
+https://docs.plaud.ai/plaud-embedded/changelog.md,Changelog,3356,False,False,False
+https://docs.plaud.ai/plaud-mcp-cli/mcp.md,Plaud MCP,7641,False,False,False
+https://docs.plaud.ai/plaud-mcp-cli/cli.md,Plaud CLI,5534,False,False,False
+https://docs.plaud.ai/plaud-mcp-cli/changelog.md,Changelog,1259,False,False,False
+https://docs.plaud.ai/plaud-mcp-cli/contact.md,Contact Us,861,False,False,False

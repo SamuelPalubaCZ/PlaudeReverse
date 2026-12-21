@@ -1,0 +1,8 @@
+PN0300 Quick Start Guide from MediaMarkt (document revision 3DEI0702 V1.0):
+SHA-256 06aebbb4dabb835859976eb48af47b4caf4b296005bae282833ebc01bae8c344
+PN0300 Quick Start Guide from Boulanger (document revision 3DEI0702 V1.1):
+SHA-256 9079f1e3dbe9475659615c451dca3229aa1b4ae8fa9d9a45183cfdd9b162af96
+PASS mms.pdf, page 1: https://www.plaud.ai/pages/plaud-note-pro-ui
+PASS mms.pdf, page 2: https://www.plaud.ai/pages/plaud-note-pro-ui
+PASS boulanger.pdf, page 1: https://www.plaud.ai/pages/plaud-note-pro-ui
+PASS boulanger.pdf, page 2: https://www.plaud.ai/pages/plaud-note-pro-ui

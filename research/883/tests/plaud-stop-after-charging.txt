@@ -1,0 +1,11 @@
+public SDK bdd0f1f read/write on BleAgent, setting-value callback also declared in Basic SDK.
+Bounce 2412335 embedded SDK read/write on BleAgent, setting-value callback also declared in Basic SDK.
+Documented stop reasons: device, app, time split, switch; no distinct charging reason listed.
+Bounce forwards session ID; official iOS template logs all four fields; Android template forwards only session ID.
+Android stock 4.7.0 (1401) four DEX string tables: literal charging + record/stop matches:
+classes.dex ERROR_CODE_CHARGING_STOPPED
+classes2.dex Charging stopped
+classes2.dex charging_stopped
+classes3.dex Charging stopped during upgrade
+classes3.dex OTA_PUSH_ERROR_CHARGING_STOPPED
+String-table search cannot rule out obfuscated implementations. Source only; no power or recorder test.

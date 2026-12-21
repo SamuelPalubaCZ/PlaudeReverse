@@ -1,0 +1,12 @@
+Plaud Mobile Android 4.7.0 (1401) SHA256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Source path: pg8.U0 -> ce8.B -> t4s.b1, j45 UTF-8, to8.D -> cloud update, cloud refresh -> UI
+Confirmed: ordinary cloud exception is logged after BLE success and the echoed name continues downstream.
+Bounce 2412335: RecorderSettingsView -> DeviceManager -> PlaudDeviceAgent -> bleDeviceName -> active device UI.
+Model of Android byte validation, synthetic names:
+ASCII at limit accepted
+ASCII beyond limit rejected
+accented at limit accepted
+accented beyond limit rejected
+ASCII limit plus UI suffix accepted
+reserved exact value rejected
+No app executed, no account used, no physical name change.

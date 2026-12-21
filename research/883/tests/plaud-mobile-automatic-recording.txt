@@ -1,0 +1,19 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: Android SDK apkanalyzer DEX and package index; normal client settings.
+IBleAgent exposes get/setAutoRecord, get/setAutoStopRecord and get/setPreRecord.
+The former two have independent switch parameters; PreRecord has an int.
+q4 contains direct calls to the three getters. n43 has separate dispatch
+cases for writes to AutoRecord and AutoStopRecord.
+xxi.c and xxi.d read the two switch states. xxi.l and xxi.m submit changes.
+The ce8.l settings refresh reads both separately and preserves two Boolean
+fields in q49: isAutoRecordEnabled and isAutoStopRecordEnabled. A failure
+can fall back to false when building that snapshot.
+Packaged diagnostic actions titled AutoRecord toggle and AutoStopRecord
+toggle call ob8 and rb8 respectively, which read current values first.
+PreRecord appears in the application state as sigmaPreRecord (w59). The
+cfq UI model groups it with autoCallRecordOn, earphoneText and
+autoEarDetectionOn. The PreRecord flow in gpp can submit setAutoCallRecord
+and then setPreRecord. These are additional clues for an accessory path.
+No model-883 customer-facing toggle, pre-roll length, acoustic trigger
+condition, or physical behavior was established. No state was changed.

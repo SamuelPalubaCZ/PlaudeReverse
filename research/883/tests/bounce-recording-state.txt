@@ -1,0 +1,6 @@
+PASS Active report while idle adopts the existing session
+PASS Repeated active report for the same running session does not reopen the stream
+OBSERVED Active report with a different id does not replace stale running state
+OBSERVED A late stop for an older session clears the newer running state
+OBSERVED A rejected start changes local state but does not open a stream
+OBSERVED A rejected resume replaces paused state with running

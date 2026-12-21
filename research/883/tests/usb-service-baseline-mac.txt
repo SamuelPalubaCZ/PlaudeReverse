@@ -1,0 +1,6 @@
+2026-12-20 09:55:45 CET
+USB service baseline: 1
+{"minus": {}, "plus": {}}
+host_audio: 0
+host_serial: 0
+host_media: 0

@@ -1,0 +1,4 @@
+PASS iOS SDK template queues the second recorder but drops its local placeholder
+PASS A simulated completion updates the first recorder's existing row
+PASS Bounce index add skips the distinct record from the second recorder
+PASS Bounce full reconciliation keeps both local IDs but a single session lookup

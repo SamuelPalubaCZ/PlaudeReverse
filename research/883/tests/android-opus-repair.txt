@@ -1,0 +1,8 @@
+PLAUD Android OpusRepair.kt · pinned revision bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+Actual repair function, generated Ogg Opus and JVM logger stub.
+Pinned Transom repair body matches the SDK sample byte-for-byte, excluding package.
+valid source -> unchanged
+impossible comment count -> zero; only count and second-page CRC modified
+audio pages unchanged; decoded PCM matches (288000 bytes)
+second repair -> unchanged
+missing last two audio pages -> repair false; FFmpeg decodes only 191376 of 288000 PCM bytes

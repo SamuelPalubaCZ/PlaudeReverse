@@ -1,0 +1,7 @@
+OK: 16 kHz mono, 576 vzorků na rámec, 36 ms na rámec
+OK: střih 0,17–1,43 s, skutečně zapsáno 1.296 s
+OK: spojení CBR, druhý díl od 2.088 s
+OK: všechny zvukové rámce ve spojeném souboru jsou bajtově shodné
+OK: spojení 16 a 24 kHz odmítnuto
+OK: FFmpeg dekódoval výstup trim
+OK: FFmpeg dekódoval výstup merge

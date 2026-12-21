@@ -1,0 +1,24 @@
+December 20, 2026. SDKs iOS, macOS and DriverKit 27.3; Swift 6.4.4.
+Static checks only. No account, Apple device or recorder connected.
+
+Swift probes:
+  import ExternalAccessory; func protocols(_ accessory: EAAccessory) -> [String] { accessory.protocolStrings }
+  import USBDriverKit
+  import AccessorySetupKit; func choose() { _ = ASAccessorySession() }
+  import UIKit; import UniformTypeIdentifiers
+  @MainActor func choose() { _ = UIDocumentPickerViewController(forOpeningContentTypes: [.wav]) }
+
+xcrun swiftc -typecheck with each SDK and target:
+  arm64-apple-ios18.0: EAAccessory OK; USBDriverKit module absent; ASAccessorySession OK; document picker OK.
+  arm64-apple-ios18.0-simulator: EAAccessory OK; USBDriverKit module absent; ASAccessorySession OK; document picker OK.
+  arm64-apple-macos15.0: EAAccessory OK; Swift USBDriverKit module absent; AccessorySetupKit module absent; UIKit module absent.
+  arm64-apple-ios18.0-macabi with System/iOSSupport frameworks and includes:
+    EAAccessory OK; document picker OK; ASAccessorySession explicitly unavailable in Mac Catalyst.
+
+DriverKit C++ probe:
+  #include <USBDriverKit/IOUSBHostDevice.h>
+  void inspect(IOUSBHostDevice *device) {}
+  xcrun --sdk driverkit clang++ -fsyntax-only -target arm64-apple-driverkit24.0 -isysroot <driverkit SDK> probe.cpp
+  Result: passed.
+
+A successful static check does not establish USB enumeration, matching or permissions on a physical host.

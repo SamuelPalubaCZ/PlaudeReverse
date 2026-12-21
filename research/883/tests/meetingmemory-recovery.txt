@@ -1,0 +1,15 @@
+test_done_disabled_blocked_and_bad_evidence_do_not_start (test_manual_recovery.ManualRecoveryTests.test_done_disabled_blocked_and_bad_evidence_do_not_start) ... ok
+test_healthy_live_worker_is_not_restarted_but_stale_one_gets_owned_request (test_manual_recovery.ManualRecoveryTests.test_healthy_live_worker_is_not_restarted_but_stale_one_gets_owned_request) ... ok
+test_manual_restart_continues_same_job_without_backoff_then_finishes (test_manual_recovery.ManualRecoveryTests.test_manual_restart_continues_same_job_without_backoff_then_finishes) ... ok
+test_recovery_request_stops_owned_group_and_is_not_reused_for_next_attempt (test_manual_recovery.ManualRecoveryTests.test_recovery_request_stops_owned_group_and_is_not_reused_for_next_attempt) ... ok
+test_retry_preserves_identity_attempts_and_originals (test_manual_recovery.ManualRecoveryTests.test_retry_preserves_identity_attempts_and_originals) ... ok
+test_encoder_padding_failure_recovers_same_range_then_reuses_cache (test_manual_recovery.SliceRecoveryTests.test_encoder_padding_failure_recovers_same_range_then_reuses_cache) ... ok
+test_other_encoder_errors_keep_diagnostic_without_accepting_partial_audio (test_manual_recovery.SliceRecoveryTests.test_other_encoder_errors_keep_diagnostic_without_accepting_partial_audio) ... ok
+test_loaded_desktop_chat_does_not_block_delivery (test_archive_process_recovery.NativeProcessTests.test_loaded_desktop_chat_does_not_block_delivery) ... ok
+test_old_worker_entrypoint_is_a_safe_one_shot_migration (test_archive_process_recovery.NativeProcessTests.test_old_worker_entrypoint_is_a_safe_one_shot_migration) ... ok
+test_separate_processes_publish_exactly_one_event (test_archive_process_recovery.NativeProcessTests.test_separate_processes_publish_exactly_one_event) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.420s
+
+OK

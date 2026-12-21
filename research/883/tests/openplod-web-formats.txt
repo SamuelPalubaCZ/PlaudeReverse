@@ -1,0 +1,35 @@
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+OBSERVED: .opus upload rejected with HTTP 500
+PASS: clip.wav returns original bytes and type audio/wav after restart
+OBSERVED: webkit 27.2 clip.wav, duration initially 2.000 s, after play and pause 2.000 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.wav, ended event at 2.000 s, reported duration 2.000 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin
+OBSERVED: chromium 159.0.8154.6 clip.wav, duration initially 2.000 s, after play and pause 2.000 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.wav, ended event at 2.000 s, reported duration 2.000 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin
+PASS: clip.mp3 returns original bytes and type audio/mpeg after restart
+OBSERVED: webkit 27.2 clip.mp3, duration initially 2.040 s, after play and pause 2.040 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.mp3, ended event at 2.040 s, reported duration 2.040 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin
+OBSERVED: chromium 159.0.8154.6 clip.mp3, duration initially 2.000 s, after play and pause 2.000 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.mp3, ended event at 2.000 s, reported duration 2.000 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin
+PASS: clip.ogg returns original bytes and type audio/ogg after restart
+OBSERVED: webkit 27.2 clip.ogg, duration initially 2.040 s, after play and pause 2.040 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.ogg, ended event at 1.500 s, reported duration 1.500 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin
+OBSERVED: chromium 159.0.8154.6 clip.ogg, duration initially 2.006 s, after play and pause 2.006 s
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+OBSERVED: clip.ogg, ended event at 2.006 s, reported duration 2.006 s
+PASS: with the browser offline, seek succeeds and the player emits ended without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin

@@ -1,0 +1,6 @@
+app/Bounce/Device/HardwareLogManager.swift · pinned Bounce revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Actual manager code, BLE and device dependencies stubbed. No hardware traffic.
+list only, manual stop -> ready: LIST_ONLY
+offsets 4 then 0, stream end -> ready: BBBBAAAA
+stop then nonempty end -> ready: BODY
+restart after 100 ms -> early timeout: Fetch timed out. No log response received from recorder.

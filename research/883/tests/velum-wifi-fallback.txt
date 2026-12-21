@@ -1,0 +1,6 @@
+PASS: profile 883 allows a fresh known-size download; disabled Wi-Fi, unknown size and saved partials use BLE
+PASS: complete Wi-Fi result does not call BLE
+PASS: a reported path failure starts BLE and closes the Wi-Fi session afterward
+PASS: timeout takes the same fallback path
+OBSERVED: an exception constructing the Wi-Fi session escapes without BLE fallback
+No real Wi-Fi, BLE, connection authorization or recorder used.

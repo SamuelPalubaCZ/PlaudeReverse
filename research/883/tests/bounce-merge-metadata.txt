@@ -1,0 +1,4 @@
+PASS Metadata uses actual part placements, while source recording dates remain separate
+PASS An out-of-range mark in the first part is carried into the audio span of the second
+PASS Repeated merge serializes direct parents only, while retaining shifted marks
+PASS A part without transcript marks the stitched text incomplete

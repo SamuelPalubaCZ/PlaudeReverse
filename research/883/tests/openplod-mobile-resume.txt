@@ -1,0 +1,8 @@
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+PASS: paired mobile upload committed 65536 bytes before server shutdown
+PASS: real mobile uploader resumes where the restarted server last committed
+PASS: lost chunk acknowledgement triggers offset refresh without retransmitting bytes
+PASS: a new mobile upload attempt reuses acknowledgement with no new chunks or duplicate item
+PASS: independent backend restart finds the same item and source provenance in SQLite
+PASS: playback endpoint returns original bytes and correct 206 when seeking near the end
+PASS: retrieved copy decodes locally to all 96000 mono sample frames after restart

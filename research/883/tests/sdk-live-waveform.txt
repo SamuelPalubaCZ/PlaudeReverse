@@ -1,0 +1,5 @@
+PASS: the last nonzero level repeats across timer ticks without new PCM
+PASS: publishing paused does not stop or clear the level timer
+PASS: an injected callback from a different session updates the displayed level
+PASS: stopping the timer clears the last level for a later start
+No actual PCM decoder, device, Bluetooth, audio file or UIKit used.

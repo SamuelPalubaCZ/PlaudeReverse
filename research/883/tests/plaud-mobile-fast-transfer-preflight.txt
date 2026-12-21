@@ -1,0 +1,24 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: normal Fast Transfer UI and phone permission handling.
+Method: Android SDK apkanalyzer dex code, manifest and resource cross-check.
+
+aob.invoke constructs the Fast Transfer tap handler cob and renders the
+vpn_detected_title / fast_transfer_vpn_detected_alert dialog.
+cob.invoke:
+  When a transfer flow object already exists, redisplay it and return.
+  Otherwise kmi.a reads ConnectivityManager.getActiveNetwork() and
+  getNetworkCapabilities(active). hasTransport(4), Android TRANSPORT_VPN,
+  sets the VPN dialog state and returns before starting the new flow.
+  Extracts device category with lc9$a.c based on the device serial.
+  On API >=33 when NEARBY_WIFI_DEVICES is absent, stores the continuation
+  and requests permission. Otherwise invokes the continuation directly.
+  The NOTE_PRO branch (lc9.S, includes 883) stores false in the UI flag.
+tza -> krw.b -> qx0.x -> t7n.s carries the flag to the connection sheet.
+The flag controls the status-light hint Filelist_fasttransfer_connectthree,
+not the hotspot connection logic. The first two steps remain in the sheet.
+r7n.d separately renders the hotspot explanation and Enable fast transfer.
+
+These checks concern entry into one Android flow; there is no version gate
+on the recorder in the inspected click handler. No live transfer, VPN
+change, Android permission change, device setting or network trace was used.

@@ -1,0 +1,8 @@
+ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers
+Synthetic 440 Hz tone for 2.5 s, then 1000 Hz for 0.5 s; MP3 mono 16 kHz 64 kb/s with original index header.
+Test prefix removed complete final MP3 frames, preserving the original index header and frame-aligned end.
+complete: file bytes=25100; ffprobe duration=3.000000 s; decode=ok; decoded frames=48000; decoded duration=3.0 s; duration exit=0
+  macOS afinfo: estimated duration: 3.096000 sec
+prefix: file bytes=18476; ffprobe duration=3.000000 s; decode=ok; decoded frames=35183; decoded duration=2.1989375 s; duration exit=3
+  macOS afinfo: estimated duration: 3.096000 sec
+ZIP: CRC=passed; audio decoded=2; decode failures=0

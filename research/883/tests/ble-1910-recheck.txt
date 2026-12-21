@@ -1,0 +1,5 @@
+2026-12-20 10:49:11 CET
+Bez rozpoznané shody. Výsledek neprůkazný.
+Filtr CoreBluetooth: 1910
+Všechna hlášení: 0, z toho 0 bez identifikačních dat výrobce.
+Pozorování BLE: 18 s, 0 odpovídajících vysílačů, 0 hlášení CoreBluetooth.

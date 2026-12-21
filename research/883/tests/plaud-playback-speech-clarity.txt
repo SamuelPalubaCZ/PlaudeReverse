@@ -1,0 +1,7 @@
+Plaud Mobile Android 4.7.0 (1401) SHA256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Android labels in v1l.a, player writes in q3l.invokeSuspend and d2l.v0.
+Playback samples: au2.P -> 256-sample blocks -> LibSoundPlus.b -> native DSP when enabled and initialized -> st2.b -> AudioTrack.
+Disabled player path feeds the original samples in au2.P. Wrapper also returns original samples after null native output.
+Separate checked share/export class m9b uses FFmpegKit + mono/16 kHz codec parameters, with no direct call to LibSoundPlus.
+Bounce 2412335: matching SDK DSP declaration; no direct Swift call to PlaudAlgoTool/NsAgcUtil; AVAudioPlayer for file playback; explicit ns_agc=false in the legacy live decoder.
+Static call paths only. No native DSP was initialized or fed live recorder data.

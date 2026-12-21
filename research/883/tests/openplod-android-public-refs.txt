@@ -1,0 +1,101 @@
+2026-12-20T14:47:19+00:00
+Public OpenPlod upstream and direct GitHub forks; released tags and advertised branch heads.
+14 repositories, 82 refs (6 release tags), 71 unique commits
+Unique commits by status: {'P20-required': 70, 'path-absent': 1}
+Distinct checked function bodies: 1
+Release assets: Android APK/AAB: 0
+Public issue/PR title count: 32
+Titles mentioning P22 / protocol 22 / V1.1.6: []
+repo ref commit advertisement-predicate function-body-sha256-prefix
+RemiPelloux/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/custom-speech-endpoint 0f01127685e7e267140d9e06b8b32a1b467eb6fc P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/desktop-polish c202e0b835299555755502b380a021b28990414f P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/export-audio-from-recordings d4f284465aa1588abf8da4fdc28ddba9d3499616 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/german-locale-and-ai-language 4ca4ad697c4822080ed8216d68fc1d5b238ac61e P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/local-ai-discovery-ux 47a90743bffb37dd5cbfe6134b4328e10436c985 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/long-recording-ai-chunking 84ccdb6b37e1dd5c0d16b786e4e8604ffd85421a P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/merge-recordings e13424448e6070e5d42ef55daff3c906d5c581bf P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/nested-collections f8044b7fc19a42b5e719917b7664c35c529e3ecc P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/plaud-hardware-markers c7c0a1da2230a3ab6130d32140567d47231423a7 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/preview-inline-ai-prompts 4a97dca5bac01604435f033da2b2a8144c5df988 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/feat/ui-ergonomics f25f30fcf017af4a2a661898b8dc25683361ea3d P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/fix/macos-ble-zero-identifier f185ac5470e0b01a89db034b8910d8caece522d5 P20-required 463cd1c0052fa4c1
+netztaucher/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+alfredopalmisano/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+apasiani/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+falkaabi/OpenPlod refs/heads/feat/plaud-note-full-serial-and-model-ui ea116e19f0ec166e0a45e974110c1f3c4774e806 P20-required 463cd1c0052fa4c1
+falkaabi/OpenPlod refs/heads/feat/whisper-model-folder-and-large-v3 83511d34776ed12c2e54cfd19aaef019e9233722 P20-required 463cd1c0052fa4c1
+falkaabi/OpenPlod refs/heads/fix/macos-homebrew-path 938df23440bdf5a5eb2fa1ace9f6b6f6f22a2808 P20-required 463cd1c0052fa4c1
+falkaabi/OpenPlod refs/heads/integration/plaud-note-with-pr5 422a2fb2299d4205dcccead38c6517bfa3046e6a P20-required 463cd1c0052fa4c1
+falkaabi/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/macos-bundle-signing f12a05bff02f75bb62915bbb3bac5ddc0667b33c P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/openai-compatible-audio 75ad508cd3b7c203169b73c2d50abd60f62c2fe6 P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/plaud-personal-authorization a842cf0c824dc34d192d7cb9fda240f9a14bb6be P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/plaud-verified-delete 1fef83ff0c01a7eb356ee141c5504fe4b219a2d3 P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/recordings-export da69ad0a5253cb6f6647780cb1b46edbf3e17898 P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/codex/signed-desktop-updates 4d64e34a08bb65ec659cbdc96b47ed7d49c90709 P20-required 463cd1c0052fa4c1
+lybertybox443/OpenPlod refs/heads/main d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+pandapanda57/OpenPlod refs/heads/main 538a72b01ed45c8ffef72064a5cd05f535a72714 P20-required 463cd1c0052fa4c1
+pandapanda57/OpenPlod refs/heads/windows-fix-1.0.0 2842138650a01137d0a34456a09cada7816c8396 P20-required 463cd1c0052fa4c1
+BCIT-Formation/OpenPlod refs/heads/docs/documentation-index adfe445c8688d0e053140354d8fada808923b086 P20-required 463cd1c0052fa4c1
+BCIT-Formation/OpenPlod refs/heads/main d0d15d9bf6167c61675f724e9df1c52f789bc188 P20-required 463cd1c0052fa4c1
+Meyblaubaer/OpenPlod refs/heads/main d5c27989b05837cd49ff7780595514e133bd1c0d P20-required 463cd1c0052fa4c1
+Meyblaubaer/OpenPlod refs/heads/plaud-note-raw-opus f3c01922ae7d44c5931fa433f12d1d1991741f98 P20-required 463cd1c0052fa4c1
+iksangLee/OpenPlod refs/heads/main d5c27989b05837cd49ff7780595514e133bd1c0d P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/analysis-evidence-match d3f80eb5f7f58a57c87f10078143d0273f11cc42 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/approved-phones 9c07c83058d16970e11b655e754c82b94de436e5 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/background-summary 25a4b0b2adcaffdf7f3d5ff6c9baf60403fa49ba P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/background-sync b0e3d29f15d1d4f31a631d71f3cb02a62ce083cc P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/chat-context-size feff386be0395e028a8f17773d46f1657ec228b3 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/delete-from-recorder 5a091a7d9af9129320da7df27a9d6c2638b6c7c5 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/fix-bridge-twin 9f0217ce0f58625d863caec57ac3b469bf796ade P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/fix-cloud-import-size 6d30fabf2cfd93b3a709cd04ebf4de718e0ff5af P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/folder-import-sidecar 637de6da08d8aae06ed84090fad64f9fa9dc0eb4 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/in-app-confirm be92da981797f0826b689ddba9d2e29c41f2a0ac P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/ios-companion 6309b2ea7dfe946b5a5bd39768a25bc02a0db3fa P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/library-auto-refresh e8e018593845a4651e7b8ebb565c6274ec68363e P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/live-updates 7fa3a8482812c889ffc70f1e95f1df7fc52c8732 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/local-build 9f40337110a4260f636b40ec5262c73be57eaf60 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/local-diarization c045b25661936915e7163e5dc6c1f64433443ee3 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/main d5c27989b05837cd49ff7780595514e133bd1c0d P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/meeting-recording 33d6090bdcad69750d2131f8ad9dad2a660985f7 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/multi-select 3639627c6dcd922dea73ca95b447a5400e2364a8 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/obsidian-export d9fd261b00b1b060d4db07a6554659e1ea0ef70c P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/ollama-long-context 4d7d6fad5c0fffba5608452680febd56e96f91ef P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/own-key-pairing 58f68a301399ea2be93b9b4ecccfd651afb6307b P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/phone-approval-ux 0dd2c94a960db3cb6b5d73352685deaa8db9d214 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/plaud-page-tabs 759e4479e451b4eadd1c38881be552f9624e7494 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/plaud-sign-in 86805ffbd6ad21c17d1401c40d2a534a07e22401 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/plaud-summary-placeholders 3afbc7b7735d9e4c59936c073a7b2bba9c334ed9 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/plaud-transfer-rows c46f6e9b451504fb68ed6a977b648956defb9c06 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/playback-copies 698b3c7a3f50ce36b0946e711a53d4debeec6e35 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/processing-feedback b6ed53c45e49b22d78aca94787974e37bcc3335a P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/recording-page-ux f01de6dd052b0fdbe40a5d8e2eb8098dc7f39e91 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/recording-summary-search 0e7426ae955eaea0ca6e853f2aa7aa3d465d42ee P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/remove-transcripts-page 27d860421cf344084c9e54f0e705ff9e9ad70776 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/speaker-identity 478ca51386938315d7869a88aa482e1afe4968dd P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/structured-summary 620b91ba9df91d67655fb94a1b542be6cc7c1d6d P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/todoist-tasks 9f93de21656ac4e04dd7dc400270e5fc487e1dac P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/transcription-languages 418bb2acb3b8b8ea64835841f05b148bf44dd447 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/trash-from-list 3dcf57d7cd931099d122d068629e33309b94d51e P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/unlink-recorder 5f54efbac19943da0f6ae286ff75e564faeea6e3 P20-required 463cd1c0052fa4c1
+devmera/OpenPlod refs/heads/verify-ai-keys a9232ab73c94537412f8aaa934761d7e285697c4 P20-required 463cd1c0052fa4c1
+mikepesh/OpenPlod refs/heads/main fa0e298809d391713817bb12cfaae98292ab938c P20-required 463cd1c0052fa4c1
+44213/OpenPlod refs/heads/main fa0e298809d391713817bb12cfaae98292ab938c P20-required 463cd1c0052fa4c1
+jjc6676/OpenPlod refs/heads/main d5c27989b05837cd49ff7780595514e133bd1c0d P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v1.1.0 d7826e87a842e6f16913816a4a5978b4cb3bec41 P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v1.0.0 5a624af1489bc0a511a756cc26fa342794656c01 P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v0.5.0 fa0e298809d391713817bb12cfaae98292ab938c P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v0.4.1 177e40b727511d0d5099be03f464b558d1c50be3 P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v0.4.0 50d59529690a11e4f77af3a5146d1bba6475802e P20-required 463cd1c0052fa4c1
+RemiPelloux/OpenPlod refs/tags/v0.3.0 119ed6766e60468116f153e952514d8dba81691a path-absent -
+v0.3.0 full tree, Plaud-named Kotlin/Java paths: 5
+src-tauri/gen/android/app/src/main/java/com/openplod/vault/PlaudExports.kt
+src-tauri/gen/android/app/src/main/java/com/openplod/vault/PlaudIdentity.kt
+src-tauri/gen/android/app/src/main/java/com/openplod/vault/PlaudPlugin.kt
+src-tauri/gen/android/app/src/main/java/com/openplod/vault/PlaudStore.kt
+src-tauri/gen/android/app/src/main/java/com/openplod/vault/PlaudVaultClient.kt
+Issue/PR opening text with exact terms: []
+#18: 1 comments; exact terms in 0
+#24: 0 comments; exact terms in 0
+#3: 0 comments; exact terms in 0

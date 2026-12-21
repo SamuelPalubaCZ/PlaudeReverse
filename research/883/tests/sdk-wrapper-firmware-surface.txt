@@ -1,0 +1,9 @@
+embedded-flutter: 21 source files, 0 matching firmware/OTA/DFU/protocolVersion
+embedded-react-native: 30 source files, 0 matching firmware/OTA/DFU/protocolVersion
+embedded-capacitor: 26 source files, 0 matching firmware/OTA/DFU/protocolVersion
+embedded-capacitor/ios/PlaudPlugin/Frameworks/PlaudDeviceBasicSDK.xcframework/ios-arm64/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations
+embedded-capacitor/nextjs-demo/ios/PlaudPlugin/Frameworks/PlaudDeviceBasicSDK.xcframework/ios-arm64/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations
+embedded-flutter/plugins/plaud_sdk/ios/Frameworks/PlaudDeviceBasicSDK.xcframework/ios-arm64/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations
+embedded-react-native/modules/plaud-sdk/ios/Frameworks/PlaudDeviceBasicSDK.xcframework/ios-arm64/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations
+embedded-react-native/react-native-demo/modules/plaud-sdk/ios/Frameworks/PlaudDeviceBasicSDK.xcframework/ios-arm64/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations
+plaud-sdk-public/sdk/ios/PlaudDeviceBasicSDK.framework/Headers/PlaudDeviceBasicSDK-Swift.h: 3/3 native OTA declarations

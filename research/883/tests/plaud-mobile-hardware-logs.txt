@@ -1,0 +1,12 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Default resource help_support_center_share_log_tips (0x7f120bc4): connected recorder log can be included.
+Resource xref and normal UI path: x6p, e7p, w6p, b7p, s6p.a.
+s6p.a can pass the actual device transport yw3 into r6p.d. r6p.i skips device-log sync when disconnected or recording and has a distinct no-transport branch.
+Collection path r6p.i / q6p / ln8 connects to device manager yw3. Verified calls getDeviceLogFileList and startSyncDeviceLogFile in device-manager classes.
+s74.onCallback extracts payload and file offset. ln8.d prepares a local file and can preallocate the expected size.
+r6p.d compares local file length with an expected size during packaging; this does not prove complete coverage of the content.
+r6p.h publishes the packaged file via FileProvider and ACTION_SEND chooser, then invokes cleanup on the local deviceLogs directory.
+Separate hardware log management code invokes deleteDeviceLogFile, outside r6p.h.
+
+Scope: static disassembly of selected app paths and resources. No paired phone, recorder dump, effective runtime behavior or outbound share.

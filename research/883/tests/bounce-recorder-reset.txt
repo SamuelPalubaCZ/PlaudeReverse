@@ -1,0 +1,4 @@
+PASS: active BLE sync, Wi-Fi setup and Wi-Fi transfer block both requests
+PASS: erase returns after requesting a storage refresh without a reply
+PASS: factory reset sends depair(clear: true) and removes the local pairing without a reply
+No real SDK, BLE connection, recorder, files or account affected.

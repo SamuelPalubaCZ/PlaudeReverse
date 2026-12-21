@@ -1,0 +1,3 @@
+PASS: live host descriptor, two alternates, cached endpoint, active port role, no private fields
+PASS: repeated devices, empty host list, absent manager and separate device match
+PASS: rejects truncated and unsupported legacy output instead of claiming no USB device

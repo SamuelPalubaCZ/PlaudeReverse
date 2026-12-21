@@ -1,0 +1,6 @@
+Revision: 081cf576f1a625efa02dc315f2eb6cc06711dd1f
+PASS: scheduled collector uses official hosted MCP, one page of up to 50, filters previously processed IDs.
+PASS: expiring audio URL is carried on the same item that is gated by transcript readiness or age.
+PASS: writing plaud_processed does not depend on audio storage succeeding.
+PASS: Google Drive adapter downloads the temporary audio URL as a file, then uploads it.
+Static assertions over original workflow JSON. No n8n server, credentials, device or cloud calls used.

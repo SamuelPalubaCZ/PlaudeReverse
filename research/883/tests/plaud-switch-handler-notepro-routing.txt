@@ -1,0 +1,7 @@
+Plaud Mobile Android 4.7.0 (1401). Device row am8.e -> lc9.a.c -> NOTE_PRO enum for project prefixes 881 and 883.
+fjl.h reads that device enum and selects Phone_cell_explain for NOTE_PRO; alternative branch uses legacy slide-switch description.
+qem.j renders the other pair of manual slide-switch descriptions. Presence of those labels in the APK alone is not device compatibility.
+Plaud-AI/plaud-sdk-public 84 application-language files; SDK documents 0 call scene, 1 recording, 2 power off; no direct read/write call in scanned app sources.
+leo-6C656F/Bounce-App 153 application-language files; SDK documents 0 call scene, 1 recording, 2 power off; no direct read/write call in scanned app sources.
+Current stock Android SDK interface dump: no literal SwitchHandler declaration in IBleAgent.
+Static evidence only. No button or switch behaviour was modified or physically tested.

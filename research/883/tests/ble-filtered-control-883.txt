@@ -1,0 +1,12 @@
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: 504C
+Všechna hlášení: 15, z toho 0 bez identifikačních dat výrobce.
+Pozorování BLE: 18 s, 1 odpovídajících vysílačů, 15 hlášení CoreBluetooth, z toho 15 připojitelných.
+Hlášení se seznamem služeb: 15/15. UUID služeb: 504C.
+Rozestupy hlášení macOS: prostřední 298 ms, nejdelší 923 ms.
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 465, z toho 8 bez identifikačních dat výrobce.
+Pozorování BLE: 18 s, 1 odpovídajících vysílačů, 9 hlášení CoreBluetooth, z toho 9 připojitelných.
+Hlášení se seznamem služeb: 9/9. UUID služeb: 504C.
+Rozestupy hlášení macOS: prostřední 302 ms, nejdelší 614 ms.

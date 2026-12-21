@@ -1,0 +1,7 @@
+Bounce WatchLink.swift · source revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Foundation-only contract; no watch, phone or Bluetooth session.
+five supported commands round-trip; unknown command rejected
+snapshot round-trips; unknown battery remains absent
+additional unknown JSON field accepted
+snapshot missing required highlightCount discarded
+primary action labels: Record / Stop / Resume

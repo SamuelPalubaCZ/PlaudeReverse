@@ -1,0 +1,6 @@
+PASS Partial survives closing and reopening the file store; incorrect append offset rejected
+PASS Complete-size partial can be promoted without a tail-check sidecar
+PASS A shortened original still returns isDownloaded == true
+PASS Failure writing the tail-check sidecar leaves the original promoted and returns success
+PASS iOS: transient output is ignored; the final audio name is enough for readiness even at zero bytes
+PASS iOS: a directory named audio.ogg is treated as ready and takes precedence over an existing WAV

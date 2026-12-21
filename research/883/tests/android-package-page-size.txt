@@ -1,0 +1,26 @@
+PLAUD_release.apk
+  application-id: ai.plaud.android.plaud
+  version-name: 4.7.0
+  version-code: 1401
+  min-sdk: 29
+  target-sdk: 36
+  SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+  arm64-v8a: 33 libraries, 33 ZIP stored
+    ELF LOAD alignment below 16384: none
+    Unaligned ZIP offsets for stored entries: none
+  x86_64: 0 libraries, 0 ZIP stored
+    ELF LOAD alignment below 16384: none
+    Unaligned ZIP offsets for stored entries: none
+app-debug.apk
+  application-id: com.plaud.template
+  version-name: 1.1.10
+  version-code: 72
+  min-sdk: 21
+  target-sdk: 34
+  SHA-256: 2d338aae109a791556d1afdde60a47adb483d67913cd5bcfd405344d06e5aa7c
+  arm64-v8a: 6 libraries, 0 ZIP stored
+    ELF LOAD alignment below 16384: libconscrypt_jni.so (4096), liblame.so (4096)
+    Unaligned ZIP offsets for stored entries: none
+  x86_64: 6 libraries, 0 ZIP stored
+    ELF LOAD alignment below 16384: libconscrypt_jni.so (4096), liblame.so (4096), libopus.so (4096)
+    Unaligned ZIP offsets for stored entries: none

@@ -1,0 +1,6 @@
+Offscribe 5bb1010e7981bb061500beac0dbacb26d5db60dc. Swift replay on macOS, with a stub central manager, no Bluetooth.
+
+PASS model arms only when the restored list includes the saved identifier
+PASS connection callback without an active setup starts no service discovery
+PASS restored peripheral is reused and requested again, without direct discovery or a setup timer
+PASS matching connection callback starts the timer and service discovery

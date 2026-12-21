@@ -1,0 +1,18 @@
+Artifact: Plaud Mobile for Android 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Static inspection with apkanalyzer dex code, DEX package inventory and selected reference lookup.
+
+o14.invokeSuspend invokes IBleAgent.getState with n14 as response callback.
+n14.onCallback reads GetStateRsp.getState(), compares to DeviceStatus.RECORDING, reads getSessionId(), and calls to8.w.
+inm.b is one application caller of this getState path.
+to8.w examines previous local recording state and incoming activity and identity:
+  locally recording and device no longer recording: stop local state;
+  recorder recording with positive ID and client idle: recover recording;
+  recorder recording with positive ID differing from active local ID: replace local session;
+  same active ID: no additional reconstructed state.
+to8.x creates RecordState with isRecording=true, isPaused=false and startTime=session ID times 1000.
+yw3.T and yw3.j0 call recordPause and recordResume with session identity.
+inm.c and inm.d inspect status before applying successful pause and resume changes.
+The separate AudioSyncDeviceEventTracker implementation also accepts a device status report, but the application evidence above comes from its own direct getState callback path.
+
+No handset, recorder, running recording, account, disconnect or playback used in this check.

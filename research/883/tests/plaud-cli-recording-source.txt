@@ -1,0 +1,3 @@
+PASS: fixed readable list columns omit a supplied serial, while raw JSON preserves it
+PASS: readable detail shows a supplied scalar serial and skips null
+PASS: legacy file detail prints the supplied serial or a dash when missing

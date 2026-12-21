@@ -1,0 +1,4 @@
+PASS a first paused state does not create a Live Activity
+PASS tapping Pause sends a request; the activity changes when paused state is published
+PASS resume keeps the original timer anchor even with a newer supplied start
+PASS tapping Stop sends a request; the activity ends on the idle state

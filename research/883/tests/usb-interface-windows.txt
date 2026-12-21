@@ -1,0 +1,5 @@
+PASS Audio and COM share one USB parent; a disk on a second same-model device stays separate
+PASS Internal disk, raw PnP IDs, product names and unknown service names are excluded
+PASS Missing parents and cycles do not assign children to an unrelated USB device
+PASS PnP problem-code changes alter only the owning device signature; order does not matter
+PASS Detach removes one group's data; identical anonymous profiles preserve multiplicity

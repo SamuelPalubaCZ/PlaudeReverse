@@ -1,0 +1,22 @@
+macOS 27.3, start approximately 2026-12-20T12:19:53Z
+Check883 --observe --observe-seconds 90
+Passive observation, no device interaction or ownership verification.
+
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 1535, z toho 167 bez identifikačních dat výrobce.
+Pozorování BLE: 90 s, 2 odpovídajících vysílačů, 115 hlášení CoreBluetooth.
+Okno 0–15 s: 19 odpovídajících hlášení.
+Okno 15–30 s: 15 odpovídajících hlášení.
+Okno 30–45 s: 16 odpovídajících hlášení.
+Okno 45–60 s: 25 odpovídajících hlášení.
+Okno 60–75 s: 28 odpovídajících hlášení.
+Okno 75–90 s: 12 odpovídajících hlášení.
+Připojitelnost z oznámení: 115 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 115/115. UUID služeb: 504C.
+Hlášení s daty služeb: 0/115. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 113/115.
+Podmínky filtru OpenPlod z oznámení: název 113/115, služba 1910 0/115, alespoň jedna 113/115.
+RSSI při skenu: 115/115 platných hodnot, min -84, medián -77.0, max -75 dBm.
+Tx Power v oznámení: 0/115 platných hodnot, neuváděno.

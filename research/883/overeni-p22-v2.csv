@@ -1,0 +1,19 @@
+run_id,stage,expected_evidence,status,observed_value
+,01_profile,883 V1.1.6 a pozorovaný P22,nezjištěno,
+,02_setup,stejný účet a původní vazba zachována + výsledek ECC bez obsahu,nezjištěno,
+,03_network,internet nedostupný od restartu před vznikem vzorku + BLE zapnuté,nezjištěno,
+,04_session,nová relace dokončena,nezjištěno,
+,05_list,nový vzorek v čerstvém seznamu,nezjištěno,
+,06_transfer,očekávané a uložené bajty + stav přenosové kontroly,nezjištěno,
+,07_container,verze originálu potvrzena klientem,nezjištěno,
+,08_conversion,nové Ogg a výsledek kontroly proudů,nezjištěno,
+,09_decode,délka a počet dekódovaných vzorků,nezjištěno,
+,10_playback,začátek i konec slyšitelný po restartu bez BLE a internetu,nezjištěno,
+,11_retention,originál na rekordéru zůstal,nezjištěno,
+BLE-OFFLINE-01,profile_advertisement,verze a P22 ve výpisu Macu,místní pozorování,"Odpovídající profil 883 / V1.1.6 / P22, 29 hlášení se službou 504C. Výpis mimo mobilní relaci."
+BLE-OFFLINE-01,preconditions,nový klip a nedostupný internet před pořízením,potvrzeno majitelem,Režim letadlo a vypnutá Wi-Fi před vznikem nového klipu. Dosavadní autorizovaná aplikace.
+BLE-OFFLINE-01,mobile_transfer,klip se přenesl bez internetu,potvrzeno majitelem,"BLE zapnuté pro přenos. Bajty, čas, verze aplikace a log relace nebyly zaznamenány."
+BLE-OFFLINE-01,playback_without_radios,poslech po vypnutí Bluetooth,potvrzeno majitelem,Klip se přehrál při vypnutém Bluetooth i Wi-Fi.
+BLE-OFFLINE-01,app_relaunch,poslech po úplném ukončení a opětovném spuštění,potvrzeno majitelem,Stejný klip se přehrál po novém spuštění aplikace bez internetu a BLE. Restart telefonu nezkoušen.
+BLE-OFFLINE-01,standalone_export,místně uložený a čitelný WAV nebo MP3,nezjištěno,V pokusu nebyl dodán soubor mimo Plaud Mobile.
+BLE-OFFLINE-01,recorder_copy,stav kopie klipu na rekordéru po přenosu,nezjištěno,V pokusu nebyl odečten stav zdrojové kopie.

@@ -1,0 +1,4 @@
+PASS A fresh 64 MiB download is approved at 328 MiB free, blocked one byte below
+PASS Resuming with 30 MiB already present lowers the required free space to 298 MiB
+PASS Download approval does not imply space for a 576000044-byte five-hour playback WAV
+PASS The reserve is still applied when the pending download list is empty

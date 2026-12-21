@@ -1,0 +1,15 @@
+macOS 27.3, Playwright Core 1.65.0, WebKit build 2388 (27.2), FFmpeg 9.0.2
+Two-second synthetic source, remuxed Opus from Ogg to WebM, local blobs and muted playback.
+
+FFmpeg wav: decoded 96000 mono samples at 48000 Hz
+FFmpeg mp3: decoded 96000 mono samples at 48000 Hz
+FFmpeg ogg: decoded 96000 mono samples at 48000 Hz
+FFmpeg webm: decoded 96000 mono samples at 48000 Hz
+AVAudioPlayer wav: ready=true duration=2.000 seek=1.500
+AVAudioPlayer mp3: ready=true duration=2.040 seek=1.500
+AVAudioPlayer ogg: ready=false duration=2.000 seek=1.500
+AVAudioPlayer webm: rejected NSOSStatusErrorDomain 1954115647
+WebKit wav: duration=2.000 seek=1.500 ended=true
+WebKit mp3: duration=2.040 seek=1.500 ended=true
+WebKit ogg: duration=1.974 seek=1.500 ended=true
+WebKit webm: duration=2.014 seek=1.500 ended=true

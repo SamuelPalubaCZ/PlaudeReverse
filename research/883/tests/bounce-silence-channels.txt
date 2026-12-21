@@ -1,0 +1,4 @@
+left-first.wav: 0.38–1.62, 3.38–4.62 s kept
+right-first.wav: 1.88–3.12 s kept
+silent.wav: 0.00–5.00 s kept
+PASS: midpoint discarded or retained according to channel order; all-silent control retained.

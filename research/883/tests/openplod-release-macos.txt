@@ -1,0 +1,12 @@
+OpenPlod_1.1.0_aarch64.dmg: OK
+hdiutil: WARNING: 'hdiutil attach -readonly -nobrowse -mountpoint ...' is deprecated. Please use 'diskutil image attach --readOnly --mountOptions nobrowse --mountPoint ...' instead.
+com.openplod.vault
+1.1.0
+openplod: arm64
+openplod-server: arm64
+plaud-bridge: arm64
+Identifier=com.openplod.vault
+Signature=adhoc
+TeamIdentifier=not set
+codesign --verify --deep --strict: PASS
+Static inspection of the read-only disk image; application and helpers were not launched.

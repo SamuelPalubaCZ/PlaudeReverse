@@ -1,0 +1,5 @@
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+PASS: bare multipart uses the import-time timestamp despite earlier BWF metadata
+PASS: explicit recorded_at and folder metadata.json preserve their separate capture dates
+PASS: re-uploading identical bytes with a new date leaves the original date unchanged
+PASS: after restart all three downloads retain their original bytes, including BWF metadata

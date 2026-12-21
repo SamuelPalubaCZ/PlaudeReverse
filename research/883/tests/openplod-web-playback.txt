@@ -1,0 +1,9 @@
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+PASS: normal multipart import persists identical local WAV bytes with no Plaud account
+PASS: existing source ID or identical bytes deduplicate to original, preserving its audio
+PASS: independent backend restart finds the same item and export provenance in SQLite
+PASS: playback endpoint returns original bytes and correct 206 when seeking near the end
+PASS: retrieved copy decodes locally to all 96000 mono sample frames after restart
+PASS: actual OpenPlod web player advances audio and pauses after a clean restart
+PASS: with the browser offline, the loaded audio seeks and plays to its end without another request
+PASS: original audio downloaded from the UI with matching bytes; web page used no external origin

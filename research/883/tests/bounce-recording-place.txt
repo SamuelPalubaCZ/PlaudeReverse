@@ -1,0 +1,5 @@
+PASS: recent sync gets a labeled approximation; a recording older than 30 minutes stays untagged
+OBSERVED: a future timestamp also passes the sync age check
+PASS: simulated phone location is attached after audio arrives
+PASS: manual > record-start > calendar > sync; weaker updates cannot overwrite
+No iPhone location service, SDK, BLE connection or real recordings used.

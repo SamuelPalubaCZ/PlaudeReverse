@@ -1,0 +1,21 @@
+bun test v1.3.14 (d1632b29)
+
+src/transcription/long-audio.test.ts:
+(pass) chunks only when the provider limit or configured duration requires it, with overlap [1.58ms]
+(pass) merge offsets times and drops overlap speech instead of duplicating it [1.96ms]
+(pass) chunked transcription checkpoints each chunk and resumes after completed ones [6.06ms]
+(pass) a chunk with a known remote job resumes polling, and providers without timestamps are refused [1.15ms]
+(pass) splitting failures are retryable and cancellation stops before the next chunk [3.25ms]
+(pass) runner blocks over-threshold work before sending, then chunks and records the ledger once confirmed [8.59ms]
+(pass) runner refuses chunking that would drop requested speaker labels [0.62ms]
+
+src/jobs/queue-retry.test.ts:
+(pass) retries only retryable errors with nothing in flight, at most twice, with backoff [68.69ms]
+(pass) never retries after a possible remote submission or a non-retryable error [32.33ms]
+(pass) restart resumes work whose checkpoint shows nothing in flight, but not uncertain submissions [0.63ms]
+(pass) cancel reports the AssemblyAI remote deletion outcome without claiming billing stopped [15.20ms]
+
+ 11 pass
+ 0 fail
+ 54 expect() calls
+Ran 11 tests across 2 files. [362.00ms]

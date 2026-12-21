@@ -1,0 +1,21 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK apkanalyzer DEX disassembly and manifest/resource inspection.
+
+m9b.d wires jab as the file-sharing callback and kab as the audio conversion
+callback in lja. The lja constructor stores them as c and d respectively.
+sta.z0 dispatches to nja, which calls lja.d (kab -> m9b.k). On a nonempty
+output path, sta.z0 invokes sta.p1 and checks share_intent_failed separately
+from audio_transcode_failed and audio_source_missing.
+sta.p1 dispatches to rja for ordinary audio file extensions. rja invokes lja.c.
+jab.invokeSuspend takes the path and requires File.exists(). It uses
+AndroidX FileProvider.c with the package-specific .nicebuild.provider suffix.
+The merged manifest selects NiceBuildFileProvider and nicebuild_file_paths
+(0x7f150006), including cache-path for the same internal cache used by m9b.k.
+jab maps .mp3 to audio/mpeg and .wav to audio/wav. It passes the content URI in
+ACTION_SEND / EXTRA_STREAM with FLAG_GRANT_READ_URI_PERMISSION, constructs
+ACTION_CHOOSER and calls Context.startActivity. The Boolean success value
+follows startActivity directly, without a destination write acknowledgment.
+
+Physical Android share target, persistent copy and stock iOS behavior were
+not tested. This is the ordinary supported user export path.

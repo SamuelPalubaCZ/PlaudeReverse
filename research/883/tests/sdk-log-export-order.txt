@@ -1,0 +1,3 @@
+PASS: bundle preparation failure shows the error and keeps the source logs
+PASS: the source logs are cleared before the share sheet is even created
+PASS: cancelling the synthetic share cannot defer the cleanup or regenerate from the old source

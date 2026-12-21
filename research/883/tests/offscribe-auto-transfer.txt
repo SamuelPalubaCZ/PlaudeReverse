@@ -1,0 +1,8 @@
+JUnit version 4.13.2
+.........
+Time: 0.032
+
+OK (9 tests)
+
+PASS A backward wall-clock jump can extend the observed wait until the stored deadline
+PASS A fresh recording with a session ID below the saved cutoff is omitted from automatic selection

@@ -1,0 +1,27 @@
+PASS: an unpowered hci0 is selected when it precedes the active USB adapter.
+PASS: reversing the manager-provided order selects the active USB adapter.
+PASS: an empty controller list returns an explicit diagnosis.
+Actual OpenPlod d7826e8 selector with synthetic adapter enumeration; no BLE or USB hardware involved.
+bun test v1.3.14 (d1632b29)
+
+../../../../../private/tmp/tmp.wFG6QQZH95/RemiPelloux/OpenPlod/src/sync/plaud-environment.test.ts:
+(pass) Bluetooth backend autodetection > names one backend per desktop platform [0.77ms]
+(pass) Bluetooth backend autodetection > reports the backend for the host it runs on [0.03ms]
+(pass) Bluetooth backend autodetection > defaults to the portable bridge rather than the macOS Swift helper [0.03ms]
+(pass) host Bluetooth check > parses a healthy doctor report [2.92ms]
+(pass) host Bluetooth check > rejects a malformed report instead of assuming it is healthy [0.36ms]
+(pass) host Bluetooth check > rejects a report that omits the adapter fields [0.08ms]
+(pass) host Bluetooth check > treats a nonzero exit as no result [0.05ms]
+(pass) audio tool detection > detects both tools when each responds [0.32ms]
+(pass) audio tool detection > reports a missing tool when the binary cannot be spawned [0.08ms]
+(pass) environment report > always reports every precondition, each with a stable id [1.72ms]
+(pass) environment report > every failing check carries an actionable remediation, and passing ones do not [1.79ms]
+(pass) environment report > missing audio tools block readiness and appear as a blocker [0.13ms]
+(pass) environment report > blockers are exactly the failing checks, in check order [0.09ms]
+(pass) environment report > an unpowered adapter is reported as its own failure, not a missing bridge [0.13ms]
+(pass) environment report > does not run the host check when no bridge is available [0.50ms]
+
+ 15 pass
+ 0 fail
+ 32 expect() calls
+Ran 15 tests across 1 file. [124.00ms]

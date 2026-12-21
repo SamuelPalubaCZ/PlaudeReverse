@@ -1,0 +1,23 @@
+20 December 2026: Korean National Radio Research Agency public conformity registration lookup.
+POST https://www.rra.go.kr/ko/license/A_c_search_view.do
+Form fields category=R, model_no=PN0300, fromdate=20250101, todate=20261220
+Returned registration results: 1. List date 2025-08-27. Status: conformity registration.
+Official detail: https://www.rra.go.kr/ko/license/A_b_popup.do?app_no=202517210000306072
+Normalized public detail fields:
+PLAUD Inc.
+기기명칭
+Plaud Note Pro Al Note Taker
+모델명
+PN0300
+파생모델명
+PN0301 PN0303 PN0305 PN0307 PN0309 PN0302 PN0304 PN0306 PN0308
+인증번호
+R-R-J5Z-PN0300
+제조자
+PLAUD Inc.
+제조국가
+중국
+인증연월일
+2025-08-27
+기타
+The public detail does not expose firmware, protocol or a physical board revision.

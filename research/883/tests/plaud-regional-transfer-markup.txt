@@ -1,0 +1,17 @@
+December 20, 2026. Direct HTML comparison-table checks, no recorder connected.
+UK https://uk.plaud.ai/pages/plaud-note-pro-1
+  SHA-256 6e7992b9fab24f5b8921683d829a889b07477b7e06fceb7cbca9374865337dbb
+  Cable to app: Plaud Note Pro; index 2
+  Cloud upload while charging: Plaud NotePin; index 0
+UAE https://uae.plaud.ai/pages/plaud-note-pro
+  SHA-256 a57f30faad3f19b0b8a1365bfb6d1e9f72ada51334f7903f123a91e3033db4bc
+  Cable to app: Plaud Note Pro; index 0
+  Cloud upload while charging: Plaud NotePin; index 2
+AU https://au.plaud.ai/pages/plaud-note-pro
+  SHA-256 5ba8b6d489fc156073bf9741984812a31ebc4b88ed54103ac66d077497b7fe17
+  Cable to app: Plaud Note Pro; index 2
+  Cloud upload while charging: Plaud NotePin; index 0
+US https://www.plaud.ai/pages/plaud-note-pro
+  SHA-256 4f4530bc9fc74512d8d113b57b3b59cf2a9b3e9918ded09fd9a900978096aaa2
+  Cable to app: absent; index None
+  Cloud upload while charging: Plaud NotePin; index 0

@@ -1,0 +1,22 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK apkanalyzer DEX disassembly. Synthetic local branch
+evaluation used no recording, account, BLE pairing or Find My enrollment.
+
+lc9.S is NOTE_PRO, canonical prefix 881. lc9$a.b and lc9$a.c map input
+prefix 883 to the same category. qq3.run has an explicit 883 to Plaud Note
+Pro display-name mapping in its scan-result construction.
+h1c.a normalizes a Find My state when serial starts with 881 or 883 and the
+numeric firmware version equals 0x10504. Only 2 and 3 are exchanged.
+g1c$c maps 0 to Off, 1 to Unbound, 2 to Bound and 3 to BoundInactive.
+Direct invocations include ce8.l (device detail) and ce8.p (getFindMyState),
+yw3$e.commonSettingNotify (push), and o0c.c (getFindMyState ack).
+This concerns application interpretation of a reported state. It does not
+test Apple account enrollment or any live device report.
+
+Synthetic verifier, input states 0/1/2/3 and their normalized values:
+  883 0x10106 [0, 1, 2, 3]
+  883 0x10504 [0, 1, 3, 2]
+  883 0x10505 [0, 1, 2, 3]
+  881 0x10504 [0, 1, 3, 2]
+  882 0x10504 [0, 1, 2, 3]

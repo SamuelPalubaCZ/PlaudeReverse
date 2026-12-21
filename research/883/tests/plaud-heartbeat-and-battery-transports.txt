@@ -1,0 +1,5 @@
+Official low-level iOS SDK declares BLE activity/sleep separately from ping/pong.
+Stock Android 4.7.0 (1401) IBleAgent declares setActive and a compiled invocation exists; no physical state inferred.
+Android Wi-Fi handler: incoming client ping supplies charging, level and voltage. A difference in any of the three updates cache and schedules the listener if present. A valid unchanged report still reaches the pong path.
+Bounce: the 15 s browser live-channel ping is a local UI event, no direct app-source SDK heartbeat or activity call found.
+Static SDK and client-source analysis. No packet replay, no Wi-Fi association, no measurement on 883.

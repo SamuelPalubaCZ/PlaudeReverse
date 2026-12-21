@@ -1,0 +1,54 @@
+Check883.swift compiled with swiftc; all built-in self-checks passed.
+Manufacturer identity values and system UUIDs compared only in memory. Recorded output contains counts only.
+Start UTC 2026-12-20T15:22:42Z
+27.3
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 2067, z toho 89 bez identifikačních dat výrobce.
+Pozorování BLE: 90 s, 1 odpovídajících identifikátorů periferií, 61 hlášení CoreBluetooth.
+Identifikace výrobce v hlášeních cíle: 1 různých, 0 pod více identifikátory CoreBluetooth.
+Skupina 1: 61 hlášení, rozsah 1.95–84.27 s, služby [504C], název pro OpenPlod 61, 1910 0, RSSI min -92, medián -84.0, max -78 dBm.
+Okno 0–15 s: 1 odpovídajících hlášení.
+Okno 15–30 s: 11 odpovídajících hlášení.
+Okno 30–45 s: 6 odpovídajících hlášení.
+Okno 45–60 s: 13 odpovídajících hlášení.
+Okno 60–75 s: 19 odpovídajících hlášení.
+Okno 75–90 s: 11 odpovídajících hlášení.
+Připojitelnost z oznámení: 61 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 61/61. UUID služeb: 504C.
+Hlášení s daty služeb: 0/61. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 61/61.
+Podmínky filtru OpenPlod z oznámení: název 61/61, služba 1910 0/61, alespoň jedna 61/61.
+RSSI při skenu: 61/61 platných hodnot, min -92, medián -84.0, max -78 dBm.
+Tx Power v oznámení: 0/61 platných hodnot, neuváděno.
+Rozestupy hlášení macOS: medián 302 ms, nejdelší 25265 ms; první až poslední hlášení 82325 ms.
+End UTC 2026-12-20T15:24:12Z
+
+Repeat scan
+Start UTC 2026-12-20T15:24:23Z
+27.3
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: (bez filtru)
+Všechna hlášení: 2800, z toho 142 bez identifikačních dat výrobce.
+Pozorování BLE: 120 s, 1 odpovídajících identifikátorů periferií, 88 hlášení CoreBluetooth.
+Identifikace výrobce v hlášeních cíle: 1 různých, 0 pod více identifikátory CoreBluetooth.
+Skupina 1: 88 hlášení, rozsah 13.89–103.81 s, služby [504C], název pro OpenPlod 88, 1910 0, RSSI min -97, medián -80.0, max -67 dBm.
+Okno 0–15 s: 6 odpovídajících hlášení.
+Okno 15–30 s: 16 odpovídajících hlášení.
+Okno 30–45 s: 17 odpovídajících hlášení.
+Okno 45–60 s: 4 odpovídajících hlášení.
+Okno 60–75 s: 13 odpovídajících hlášení.
+Okno 75–90 s: 18 odpovídajících hlášení.
+Okno 90–105 s: 14 odpovídajících hlášení.
+Okno 105–120 s: 0 odpovídajících hlášení.
+Připojitelnost z oznámení: 88 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 88/88. UUID služeb: 504C.
+Hlášení s daty služeb: 0/88. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 88/88.
+Podmínky filtru OpenPlod z oznámení: název 88/88, služba 1910 0/88, alespoň jedna 88/88.
+RSSI při skenu: 88/88 platných hodnot, min -97, medián -80.0, max -67 dBm.
+Tx Power v oznámení: 0/88 platných hodnot, neuváděno.
+Rozestupy hlášení macOS: medián 300 ms, nejdelší 19146 ms; první až poslední hlášení 89915 ms.
+End UTC 2026-12-20T15:26:23Z

@@ -1,0 +1,17 @@
+Plaud native template bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+Xcode 27.3
+Build version 27C47
+XcodeGen 2.49.1: changed projectFormat from Xcode 14.0 to xcode14_0 in the temporary checkout
+		{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], name:My Mac }
+		{ platform:macOS, arch:arm64e, name:My Mac, error:My Mac’s macOS platform doesn’t match PlaudTemplateApp.app’s supported platforms. You can change PlaudTemplateApp.app’s Base SDK or Supported Platforms to support My Mac. }
+error: The iOS deployment target 'IPHONEOS_DEPLOYMENT_TARGET' is set to 14.0, but the range of supported deployment target versions is 15.0 to 27.3.x. (in target 'PlaudTemplateApp' from project 'PlaudTemplateApp')
+Rebuilt for platform=macOS,arch=arm64,name=My Mac with IPHONEOS_DEPLOYMENT_TARGET=15.0 and code signing disabled
+** BUILD SUCCEEDED **
+ platform IOS
+    minos 15.0
+      sdk 27.3
+Bundle platforms: ["iPhoneOS"]
+Launch and hardware connection were not tested
+Apple Lookup cz: version 4.7.0; minimum OS 18.0; Mac entries 0
+Apple Lookup us: version 4.7.0; minimum OS 18.0; Mac entries 0
+Apple Lookup de: version 4.7.0; minimum OS 18.0; Mac entries 0

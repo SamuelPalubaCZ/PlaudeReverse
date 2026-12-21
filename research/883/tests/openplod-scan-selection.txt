@@ -1,0 +1,18 @@
+PASS: an unnamed peripheral advertising only 504C does not pass the early scan filter.
+PASS: an unnamed peripheral advertising 1910 passes the early scan filter.
+PASS: the Plaud substring suffices even without an advertised service.
+PASS: an earlier negative result is still returned at 14999 ms; a new probe runs at 15000 ms.
+Actual OpenPlod d7826e8 pure filter and probe cache, synthetic input only. No Bluetooth connection.
+bun test v1.3.14 (d1632b29)
+
+../../../../../private/tmp/tmp.wFG6QQZH95/RemiPelloux/OpenPlod/src/sync/desktop-plaud.test.ts:
+(pass) desktop Plaud diagnostics > preserves device presence when its connection fails [1.22ms]
+(pass) desktop Plaud diagnostics > rejects malformed scanner output and inconsistent connection state [0.49ms]
+(pass) desktop Plaud diagnostics > coalesces concurrent scans and caches their result [0.21ms]
+(pass) desktop Plaud diagnostics > reads the recorder serial and address from the advertisement [1.70ms]
+(pass) desktop Plaud diagnostics > retries failed scans after cache expiration [0.12ms]
+
+ 5 pass
+ 0 fail
+ 10 expect() calls
+Ran 5 tests across 1 file. [22.00ms]

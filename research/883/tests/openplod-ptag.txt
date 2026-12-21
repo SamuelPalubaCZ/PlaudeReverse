@@ -1,0 +1,25 @@
+bun test v1.3.14 (d1632b29)
+
+src/library/waveform-peaks.test.ts:
+(pass) computePeaksFromPcm16 > normalizes signed 16-bit PCM amplitudes into [0, 1] buckets [0.32ms]
+(pass) computePeaksFromPcm16 > returns empty array for empty PCM input [0.01ms]
+
+src/library/bookmarks.test.ts:
+(pass) bookmarks persist, deduplicate, stay in bounds and follow recording retention [16.69ms]
+
+src/sync/plaud-ogg-markers.test.ts:
+(pass) extractPlaudOggMarkersFromBuffer > extracts sorted and deduplicated PTAG timestamps from PLAUD.AI stream [0.47ms]
+(pass) extractPlaudOggMarkersFromBuffer > returns empty array for non-Plaud Ogg files [0.02ms]
+(pass) describeMarkerFromTranscript > builds a concise chapter heading and strips spoken filler words [1.44ms]
+(pass) describeMarkerFromTranscript > falls back to numbered highlight label without transcript [0.03ms]
+(pass) syncPlaudHardwareMarkers > imports PTAG markers idempotently and upgrades labels once transcript exists [3.70ms]
+
+ 8 pass
+ 0 fail
+ 17 expect() calls
+Ran 8 tests across 3 files. [69.00ms]
+PASS: PTAG packets on separate pages produce two bookmarks
+OBSERVED: two complete packets on one page produce only the first bookmark
+OBSERVED: two separate marks 1.5 seconds apart collapse into one
+OBSERVED: an initial scan without Ogg prevents re-scan after the Ogg arrives
+Synthetic local metadata only; no recorder, authorization or audio transfer used.

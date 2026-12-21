@@ -1,0 +1,9 @@
+Reference: Tento krátký záznam ověřuje přepis češtiny. Zítra dopoledne zavoláme technikovi. Magnetický kabel dorazí ve čtvrtek.
+duration=9.520500
+Whisper process profile: (version 1) (allow default) (deny network*)
+Model: ggml-base-q5_1.bin sha256=422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898
+00:00:00,000–00:00:09,240 Ten to krátky záznám ověřuje přepys češtiny, zítra do poledne zavoláme technikowy, magnetický kabel do razý večt vrtek.
+Word errors (ignoring case and punctuation): 12/15
+Model: ggml-small-q5_1.bin sha256=ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb
+00:00:00,000–00:00:09,360 Tento krátký záznam ověřuje přepis češtiny. Zítra dopoledne zavoláme technikovy. Magnetický kabel dorazí ve čtvrtek.
+Word errors (ignoring case and punctuation): 1/15

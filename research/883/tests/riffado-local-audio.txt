@@ -1,0 +1,3 @@
+PASS: the actual Riffado local provider preserves WAV bytes after reopening
+PASS: the local provider reads the exact inclusive byte range for playback
+PASS: a missing recording is distinguishable from an unavailable storage root

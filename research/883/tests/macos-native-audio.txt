@@ -1,0 +1,4 @@
+WAV: AVFoundation decoded 32000, FFmpeg 32000 mono frames at 16000 Hz.
+MP3: FFprobe reports 1408 samples of combined skip and discard metadata.
+MP3: AVFoundation decoded 33408, FFmpeg 32000 mono frames at 16000 Hz.
+Synthetic files only; no phone, remote network, recorder or sound output used.

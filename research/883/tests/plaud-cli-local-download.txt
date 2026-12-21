@@ -1,0 +1,12 @@
+PASS: selects one AUDIO object for REC and returns bytes without the download link
+PASS: existing local archive file is never overwritten
+PASS: ambiguous audio requires an explicit object selection
+PASS: interrupted or oversized download cleans up its own partial file
+PASS: signed-link 401/403 and missing object 404 do not auto-retry or leave a local file
+OBSERVED: clean EOF in a synthetic short response is saved without comparing the final byte count to Content-Length
+PASS: readable listing probes the next page, hides an empty one and retains the cursor on error
+OBSERVED: readable listing hides the cursor even when the empty preview itself has a continuation
+PASS: raw JSON preserves each cursor and retrieves both fixture recordings without preview requests
+PASS: selects the highlights block and preserves synthetic offsets across two pages
+PASS: changed source version or content prevents mixing old and new highlight pages
+PASS: oversized item, available empty highlights and missing highlights are distinguishable

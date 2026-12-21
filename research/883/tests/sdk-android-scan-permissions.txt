@@ -1,0 +1,3 @@
+PASS: requests location on API 30 and both Bluetooth permissions on API 31; explicit denial blocks scan
+PASS: already-granted path schedules settling; newly granted callback starts immediately
+OBSERVED: an empty permission result starts a scan without confirming either permission

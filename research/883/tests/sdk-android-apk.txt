@@ -1,0 +1,33 @@
+BUILD SUCCESSFUL in 1m 56s
+Template AAR is byte-identical to public native SDK AAR
+APK size: 19,892,870 bytes
+package: name='com.plaud.template' versionCode='72' versionName='1.1.10' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'21'
+targetSdkVersion:'34'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
+APK debug signature verification: success (v1 and v2)
+APK zipalign -c -p 4: success
+Merged manifest: extractNativeLibs=true
+Merged manifest: BLUETOOTH_SCAN neverForLocation inherited from SDK AAR
+APK SHA-256 2d338aae109a791556d1afdde60a47adb483d67913cd5bcfd405344d06e5aa7c
+arm64-v8a: 6 libraries; stored 0; 4 KiB aligned 0; 16 KiB aligned 0
+armeabi-v7a: 6 libraries; stored 0; 4 KiB aligned 0; 16 KiB aligned 0
+x86: 6 libraries; stored 0; 4 KiB aligned 0; 16 KiB aligned 0
+x86_64: 6 libraries; stored 0; 4 KiB aligned 0; 16 KiB aligned 0
+AAR native libraries found in APK: 20/20
+Present AAR native libraries with changed bytes: none
+Missing AAR native libraries: none
+apksigner noted 51 META-INF entries exempt from v1 JAR signing; APK verification passed
+Upstream JVM tests:
+  com.plaud.template.AudioExportFormatTest: 5 tests, 0 failures, 0 errors, 0 skipped
+    defaultFormatIsMp3AndAllFourSdkFormatsAreMapped
+    parsingHandlesAllFormatsCaseSensitivityAndFallback
+    sharedPreferencesPersistenceRoundTripsAllFourFormats
+    playbackSupportAndExportMimeTypesMatchAllFormats
+    transcriptionGuardRejectsWavAndPcmAndAllowsMp3
+  com.plaud.template.DeviceModelWhitelistTest: 5 tests, 0 failures, 0 errors, 0 skipped
+    deviceAndPairedInfoDisplayNamesUseSdkModelFallback
+    pairedDeviceTypeMapsAllSdkModelsAccurately
+    sdkDefaultSupportedModelsAndIsSupportedDeviceMatchContract
+    sdkDeviceModelEnumAndSerialResolutionMatchContract
+    scanDisplayNameSanitizesGarbageAndFallsBackToSdkModelDisplayName

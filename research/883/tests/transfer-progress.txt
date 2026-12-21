@@ -1,0 +1,5 @@
+PASS: official template uses SDK speed, keeps the last positive value at zero, and suppresses speed while converting
+OBSERVED: the modeled bar fraction still advances from 99% to 100% in the conversion phase
+OBSERVED: Bounce reports both 100% and a positive estimated transfer speed on the same callback
+PASS: finishing one item out of two is 50% independently of the files' sizes
+Simulated SDK callbacks; no Wi-Fi, BLE, physical recorder or real recording was used.

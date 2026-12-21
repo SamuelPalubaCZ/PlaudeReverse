@@ -1,0 +1,14 @@
+Taiwan NCC official public dataset 5996, retrieved 20 December 2026
+CSV source: https://api.ncc.gov.tw/uploaddowndoc?file=datagov%2Fvv_IPCCDB.csv&filedisplay=vv_IPCCDB.csv&flag=doc
+bytes=22896374 sha256=13be502031b6bb95ffa1b7c831f54386dc0eb8a3a4e2db9f8abefd2bf442f0b5 CSV physical lines=122697
+Exact certificate or exact PN0300–PN0309 model matches: 1
+設備種類 LP
+審定證明編號 CCAH25LPB620T9
+設備名稱 Plaud Note Pro 智慧錄音卡
+型號 PN0300
+申請廠商 PLAUD Inc.
+驗證機構 德凱認證股份有限公司
+審驗日期 20251022
+換證日期 20260902
+驗證明是否仍屬有效 Y
+廢止撤銷或註銷日期 (blank)

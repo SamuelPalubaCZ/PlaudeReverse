@@ -1,0 +1,9 @@
+iOS template bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405 and Bounce 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Swift replay on macOS, with a stub SDK and no recorder, Bluetooth or network.
+
+PASS iOS template: no cached object yields false Wi-Fi support and empty firmware display
+PASS iOS template: refresh requests state and storage; publishing the matching SDK object copies the Wi-Fi flag
+PASS iOS template: simulated out-of-order cache yields another recorder's name, firmware and Wi-Fi flag
+PASS Bounce: no cached object yields false Wi-Fi support and empty firmware display
+PASS Bounce: refresh requests state and storage; publishing the matching SDK object copies the Wi-Fi flag
+PASS Bounce: simulated out-of-order cache yields another recorder's name, firmware and Wi-Fi flag

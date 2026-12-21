@@ -1,0 +1,12 @@
+bun test v1.3.14 (d1632b29)
+
+../../../../../private/tmp/tmp.wFG6QQZH95/RemiPelloux/OpenPlod/src/library/import-journal.test.ts:
+(pass) recovery completes an import whose audio was placed before the crash [10.21ms]
+(pass) recovery rolls back a staged import by moving its files aside, never deleting audio [2.57ms]
+(pass) orphaned library files are reported but kept [0.74ms]
+(pass) disk-space precheck fails clearly when the import cannot fit [1.05ms]
+
+ 4 pass
+ 0 fail
+ 13 expect() calls
+Ran 4 tests across 1 file. [125.00ms]

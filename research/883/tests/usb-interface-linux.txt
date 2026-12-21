@@ -1,0 +1,13 @@
+PASS Composite descriptor, speed, endpoint direction and host tty belong to the correct interface
+PASS USB capture and playback appear without any block device; unrelated virtual PCM is excluded
+PASS Product label and device serial are omitted
+PASS Disk and partition belong to mass storage interface; virtual disk is excluded
+PASS Audio and CDC have separate IAD groups; alternate settings and the next configuration stay separate
+PASS Only subtype 06 on the Communication interface is treated as a CDC Union
+PASS A truncated configuration is reported without exposing partial groups
+PASS Cached alternate zero has no endpoint; Audio ISO and storage Bulk remain tied to their configurations
+PASS A short endpoint is rejected without returning a partial advertised map
+PASS Device and interface authorization are independent; an empty configuration differs from unknown
+PASS Configuration changes stay visible with the same VID/PID; mismatched capture options are rejected
+PASS Exact FF/FF/FF matches distinguish host devices, interfaces and cached alternate settings
+PASS Disconnect removes the same entries even when dangling sysfs links remain

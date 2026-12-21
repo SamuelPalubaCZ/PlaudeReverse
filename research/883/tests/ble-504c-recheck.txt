@@ -1,0 +1,13 @@
+2026-12-20 10:48:24 CET
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Filtr CoreBluetooth: 504C
+Všechna hlášení: 12, z toho 0 bez identifikačních dat výrobce.
+Pozorování BLE: 18 s, 1 odpovídajících vysílačů, 12 hlášení CoreBluetooth.
+Připojitelnost z oznámení: 12 ano, 0 ne, 0 bez údaje.
+Hlášení se seznamem služeb: 12/12. UUID služeb: 504C.
+Hlášení s daty služeb: 0/12. UUID s daty: (žádné).
+UUID v poli overflow: (žádné). Vyžádané UUID: (žádné).
+Hlášení s místním názvem: 12/12.
+RSSI při skenu: 11/12 platných hodnot, min -79, medián -73.0, max -66 dBm.
+Tx Power v oznámení: 0/12 platných hodnot, neuváděno.
+Rozestupy hlášení macOS: prostřední 1 ms, nejdelší 4563 ms.

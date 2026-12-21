@@ -1,0 +1,21 @@
+APK: ai.plaud.android.plaud 4.7.0 (1401)
+SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Default strings read with apkanalyzer resources value.
+Resource IDs read from jadx resource public.xml; selected cross-references checked again with apkanalyzer dex code.
+
+0x7f1200cc  Device_manage_recordsetting_microphonegain  Microphone gain.
+0x7f1200cd  Device_manage_recordsetting_microphonegain_tips1  Unit dB, range 0 to 30.
+0x7f1200ce  Device_manage_recordsetting_microphonegain_tips2  Meeting suggestion 20 to 25 dB.
+0x7f1202a2  Me_help_diagnostictool_log  Label mentions sharing app logs with Plaud support.
+0x7f1211eb  plaud3_device_disconnected_recording_continues  Device keeps recording after disconnection.
+
+DEX confirmation:
+classes2.dex ep8.a references the gain label and rendering methods.
+classes2.dex ep8.b references both gain tips.
+classes2.dex ep8.c and ep8.d contain 30.0f in related rendering methods.
+classes2.dex s39.invoke and t6h.a each reference the gain label.
+classes2.dex fp1.c references the label about sharing application logs.
+classes3.dex yng.s and yng.y each reference the ongoing-recording disconnection warning.
+
+Direct name scan of string resources found no VPU CLK label. This is not a call path or runtime finding.
+No authenticated session, gain write, recording control, or log submission in this test.

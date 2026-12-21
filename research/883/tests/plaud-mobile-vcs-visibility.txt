@@ -1,0 +1,16 @@
+Artifact: ai.plaud.android.plaud 4.7.0 (1401)
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Methods checked with apkanalyzer dex code. All four DEX method tables and candidate instruction operands were scanned for matching constructor and field indices; candidates confirmed in disassembly.
+
+PASS: DeviceDetailUiState (mg8) sets its final visibility field from constructor argument 19.
+PASS: Default constructor supplies false for argument 19.
+PASS: DeviceDetailViewModel (pg8) constructs the initial state with default arguments.
+PASS: Synthetic state copy (mg8.a) reads the old visibility and forwards it unchanged to the constructor.
+PASS: VCS screen (zc9.a) gates rendering of zc9.b on this field.
+Static constructor call sites: only mg8 constructors, mg8.a and pg8 constructor.
+Static visibility-field access sites: mg8 constructor, copy, equals, hashCode and toString; zc9.a renderer.
+No other direct visibility write identified. Reflection, dynamic replacement and other builds not exercised.
+Firmware check: fg8 validates app versionCode at edit time, separately from renderer.
+Diagnostic record: pg8.L0 constructs the firmware refresh log with displayed version, numeric versionCode, protVersion and pageSn.
+
+No authenticated phone, app log collection, session verification or recorder configuration in this check.

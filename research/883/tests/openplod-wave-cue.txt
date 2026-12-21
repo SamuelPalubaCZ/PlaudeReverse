@@ -1,0 +1,6 @@
+OpenPlod d7826e87a842e6f16913816a4a5978b4cb3bec41, source server on macOS, FFmpeg and ffprobe 9.0.2
+
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+PASS: local WAV playback after restart preserves RIFF cue bytes but creates no OpenPlod bookmarks
+PASS: ffprobe presents cue points at 0.25 and 0.75 seconds as consecutive intervals
+PASS: FFmpeg WAV remux retains all 96000 PCM frames while dropping both cue points

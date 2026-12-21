@@ -1,0 +1,16 @@
+Run 49914028481 / artifact 17051559164 / Offscribe 5bb1010e7981bb061500beac0dbacb26d5db60dc
+APK SHA-256: 9179418bb34103520bebf3aa93548fe7208f37385d04bc1e1a0945a4881f77bf
+APK bytes: 111126183
+PASS de.offscribe.android 0.1.0, minimum API 31, target API 36
+PASS packaged manifest contains the companion bind permission, intent and connected-device transfer service
+PASS all three required service and presence declarations are present in the packaged manifest
+PASS DEX uses legacy address registration and includes three generations of presence callbacks
+Static inspection only. No Android device was attached and nothing was installed.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1

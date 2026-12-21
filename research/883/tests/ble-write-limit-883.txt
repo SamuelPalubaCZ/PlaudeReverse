@@ -1,0 +1,5 @@
+2026-12-20 09:40:48 CET
+OK: kontroly profilu a 4 syntetické kontroly PnP ID
+OK: 8 syntetických kontrol RSSI, vysílacího výkonu a mediánu
+Bez rozpoznané shody. Výsledek neprůkazný.
+Připojitelní kandidáti: 0. Inventura vyžaduje jedinou shodu.

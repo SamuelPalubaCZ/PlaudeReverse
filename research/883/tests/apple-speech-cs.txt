@@ -1,0 +1,6 @@
+macOS=27.3
+SpeechTranscriber.isAvailable=true
+SpeechTranscriber.cs-CZ=unsupported
+SpeechTranscriber.cs-CZ.installed=false
+DictationTranscriber.cs-CZ=cs-CZ
+DictationTranscriber.cs-CZ.installed=false

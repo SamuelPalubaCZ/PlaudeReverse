@@ -1,0 +1,47 @@
+Size bytes: 136938791
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Signer #1 certificate SHA-256 digest: f18db4d3bae240e20c66111f5ece0d1315c9a4961296e24e1f79ff553e6945e1
+package ai.plaud.android.plaud
+version 4.7.0 1401
+SDK 29 36
+USB-related manifest declarations:
+uses-feature android.hardware.usb.host
+uses-permission android.permission.USB_PERMISSION
+meta-data android.hardware.usb.action.USB_DEVICE_ATTACHED
+action android.hardware.usb.action.USB_DEVICE_ATTACHED
+action android.hardware.usb.action.USB_DEVICE_DETACHED
+Selected Bluetooth manifest permissions:
+android.permission.BLUETOOTH
+android.permission.BLUETOOTH_ADMIN
+android.permission.BLUETOOTH_SCAN
+android.permission.BLUETOOTH_CONNECT
+android.permission.BLUETOOTH_ADVERTISE
+Audio picker actions:
+android.intent.action.SEND
+DEX count 4, native library count 33
+Android USB class references:
+none
+Declared Android USB method references:
+none
+USB transport-related methods in the list:
+none
+DEX USB attach/detach string constants:
+none
+USB/serial/iAP2 library filenames:
+none
+Selected native USB markers:
+none
+USB host required: false
+application attach metadata: ['@ref/0x7f150001'] USB intent actions: none
+MainActivity attach metadata: none USB intent actions: ['android.hardware.usb.action.USB_DEVICE_ATTACHED', 'android.hardware.usb.action.USB_DEVICE_DETACHED']
+    resource 0x7f150001 xml/device_filter
+      () (file) res/FZ.xml type=XML
+E: resources (line=2)
+    E: usb-device (line=4)
+      A: class=255
+      A: protocol=255
+      A: subclass=255

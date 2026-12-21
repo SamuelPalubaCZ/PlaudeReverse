@@ -1,0 +1,19 @@
+PASS: RIFF detects missing metadata and padding despite identical decoded samples
+PASS: Ogg page scan separates late, missing, repeated and truncated pages from a complete chain
+PASS: counts all 144000 decoded sample frames in a three-second WAV
+PASS: detects identical WAV copy and identical samples across WAV and FLAC
+PASS: exact sample equality can coexist with a 500 ms timestamp gap inside the recording
+PASS: measures a 50 ms overlap; initial MP3 encoder delay is separate from internal discontinuities
+PASS: detects loss of 312 sample frames even though the trimmed audio decodes
+PASS: exact duration, both mismatch directions and inclusive duration tolerance
+PASS: a short second audio track fails the duration check
+PASS: decoder accepts Ogg without final page but duration differs by -6.5 ms
+PASS: rate changes are marked incomparable; lossy export differs on the same sampling grid
+PASS: invalid audio fails without exposing its filename
+PASS: identifies two distinct channels and detects their reversed order
+PASS: stereo container with two exact copies of mono is detected as one sample group
+PASS: same decoded duration, but 2500 ms of digital silence in only the right channel
+PASS: fully silent mono channel has no last nonzero frame
+PASS: BWF date and time fields are detected without revealing their values or changing the samples
+PASS: MP3 chapter offsets survive inspection without exposing the chapter or recording title
+Synthetic beeps only; no Plaud recording or network used.

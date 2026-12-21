@@ -1,0 +1,19 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Method: direct Android SDK apkanalyzer DEX and resources. Read-only research.
+
+fjl.n renders the local storage section, Clear local storage confirmation
+and outcome strings. The confirmed action uses bs7 -> phg -> hb5.b.
+The Optimize storage switch reaches chg, which persists optimize_storage.
+Its resource copy describes fetching recordings when viewed.
+hb5.b makes a set of file IDs from catalog entries with version > 0
+(oeb.m is version, verified through FileMetadataEntity.toString) and uses
+the set to select existing local audio objects for deletion. There is also
+a distinct check that skips particular in-flight or local-only audio work.
+This is selection by catalog state, not a successful fresh download test.
+In the inspected deletion path, File.delete's Boolean is not read. A catch
+for that act reaches the same subsequent object update and counter path.
+The size counter may use a catalog-derived fallback size. The UI count and
+estimated freed bytes therefore do not prove removal of every local file.
+The UI contains distinct audio-unavailable, download and downloading states.
+No storage cleanup, upload, download, account access, or setting change ran.

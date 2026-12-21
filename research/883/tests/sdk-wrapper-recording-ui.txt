@@ -1,0 +1,2 @@
+React Native: rejected start/resume display as recording; old stop clears newer display; list refreshes even without a saved file
+Capacitor: rejected start/resume display as recording; old stop clears newer display; list refreshes even without a saved file

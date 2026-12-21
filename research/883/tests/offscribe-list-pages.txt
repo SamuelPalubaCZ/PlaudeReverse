@@ -1,0 +1,10 @@
+offscribe 5bb1010e7981bb061500beac0dbacb26d5db60dc · SessionListAssembler
+Synthetic metadata only; no connection and no protected sample files.
+explicit empty response -> 0 entries
+out of order with identical duplicate -> incomplete until all slots, then 101, 202
+count changed -> rejected: Recording count changed during listing
+conflicting duplicate -> rejected: Conflicting recording-list pages
+same session in two slots -> rejected: Duplicate recording IDs
+old request -> rejected: Recording-list response for another request
+partial entry -> rejected: Truncated recording-list page
+past last slot -> rejected: Recording-list page out of range

@@ -1,0 +1,23 @@
+Artifact: Plaud Mobile 4.7.0 (1401), ai.plaud.android.plaud
+APK SHA-256: 2aaa37d2aa6f78f15072167657dabcc66ef6227cf24dd20dbcf565cfbb81b2f8
+Scope: normal diagnostics output destinations and text parser behavior.
+n6p delegates Share Log packaging to d1g.d. The implementation uses
+ZipOutputStream internally, labels the normal destination as compressed
+then encrypted, and has a separately labeled plaintext fallback. The
+ordinary support artifact therefore cannot be assumed to be a text log.
+No encrypted archive was opened in this test.
+
+yw3.L routes deviceNewFeature through f1g.N (DEBUG). g2g and e2g route
+DEBUG to x1k.c. x1k.c writes diagnostic level D to the file logger and calls
+the console helper with level 3. x1k.j returns for levels below 5 before
+the Android Log.println call. The event is not emitted to Android logcat
+by this inspected call path.
+hl8.b uses the DeviceOta tag and y1k.h for the fallback warning. The
+WARNING level reaches x1k.l, which passes priority 5 to the Android logger.
+The fallback warning can therefore be emitted without a feature report.
+This has not been measured on the owner's phone.
+
+check_capabilities.py: invalid UTF-8 in a local input file returns 2,
+prints no JSON and exposes no local path; a synthetic Android warning
+emits only a firmware_feature_timeout record. No Android device was
+present in adb devices -l.

@@ -1,0 +1,7 @@
+Bounce battery logic · revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Actual pure Swift source; synthetic battery readings, no hardware connection.
+0/nil ignored; first 20 warns; reconnect/relaunch retain latch; 26 rearms, 25 does not
+charging rearms for next unplugged reading; changing threshold resets the episode
+82 baseline, ten half-hour one-point drops -> 2 points/hour over 72...81
+file transfer ends span but retains observed step sizes
+observation gap over six hours is flagged; reversed clock discards the span

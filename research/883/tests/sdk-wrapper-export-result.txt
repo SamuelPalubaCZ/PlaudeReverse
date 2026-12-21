@@ -1,0 +1,6 @@
+Flutter: explicit WAV/PCM/Opus survives; omitted, Ogg, padded WAV and empty format map to MP3
+Flutter: bridge forwards both synthetic terminal callbacks to the host, with no first-result guard
+React Native: explicit WAV/PCM/Opus survives; omitted, Ogg, padded WAV and empty format map to MP3
+React Native: bridge forwards both synthetic terminal callbacks to the host, with no first-result guard
+Capacitor: explicit WAV/PCM/Opus survives; omitted, Ogg, padded WAV and empty format map to MP3
+Capacitor: bridge forwards both synthetic terminal callbacks to the host, with no first-result guard

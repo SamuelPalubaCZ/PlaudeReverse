@@ -1,0 +1,5 @@
+PASS Sharing returned the same existing WAV for all three simulated preferences
+PASS A stale detail record can resolve the current local file by library id
+PASS A missing source fails to share; an independent copy retains all bytes
+OBSERVED Bounce's two sanitized titles produce one temporary transcript path
+PASS The independent WAV still contains exactly 1600 frames at 16 kHz

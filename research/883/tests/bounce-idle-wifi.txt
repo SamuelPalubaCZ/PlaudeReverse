@@ -1,0 +1,7 @@
+app/Bounce/Device/IdleSyncManager.swift · pinned Bounce revision 2412335dfa0a8eae618d5d536e0f78621cdf6976
+Actual manager code with simulated SDK notifications; no Wi-Fi or recorder traffic.
+stored indices -> individual SSID queries; first free index 2
+save command -> operation 0 in pinned Bounce
+synthetic transfer-failed result -> generic connection message
+remove and reuse index -> previous success remains attached to the index
+reported URL -> diagnostic logging only in the inspected handler

@@ -1,0 +1,11 @@
+Zdroj: ios/PlaudTemplateApp/Managers/DeviceManager.swift
+Očekávaná revize: bdd0f1fe74547b8bb5ea1ff88e8ea3faab06a405
+Izolované funkce formátování, bez rekordéru a bez sítě.
+0x010106 / V -> V1.1.6
+0x010600 / V -> V1.6.0
+0x010700 / V -> V1.7.0
+0x010106 / T -> T1.1.6
+0x010106 / G -> G1.1.6
+0x010106 /  -> 1.1.6
+0x000074 / V -> V0116
+0x000000 / V -> Vunknown

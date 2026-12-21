@@ -1,0 +1,33 @@
+oblast,symbol,PLAUD BLE řádky,PLAUD Basic řádky,Bounce BLE řádky,Bounce Basic řádky,ověřeno na kusu
+Plánované nahrávání,getAlarmRec,405,—,381,—,nezjištěno
+Start po odpojení nabíječky,readRecordingAfterDisConnetEnabled,331,—,325,—,nezjištěno
+Stop při nabíjení,readStopRecordingAfterCharging,355,—,334,—,nezjištěno
+Předvolba mazání,readAutoClear,366,—,344,—,nezjištěno
+Čas vypnutí,readAutoPowerOff,328,—,322,—,nezjištěno
+Baterie,readBatteryMode,322,—,316,—,nezjištěno
+Nabíjení,getChargingState,294,1307,288,1244,nezjištěno
+Indikace baterie,blePowerChange,83,1187 / 1345,82,1161 / 1281,nezjištěno
+Režim disku,blePenState,85,43 / 1175 / 1343,84,42 / 1153 / 1279,nezjištěno
+Chyba disku,bleUDiskErr,72,1371,71,1307,nezjištěno
+Scéna,readRecScene,311,—,305,—,nezjištěno
+Zvukový režim,readRecMode,314,—,308,—,nezjištěno
+Detekce hlasu,bleVad,110,1417,106,1349,nezjištěno
+Citlivost hlasu,readVadSensitivity,317,—,311,—,nezjištěno
+VPU,readVpuGain,320,—,314,—,nezjištěno
+Mikrofon,readMicGain,324,1309,318,1246,nezjištěno
+Ukládání WAV,readRawWaveEnabled,330,—,324,—,nezjištěno
+Hlavička zvuku,readWaveHeader,888,—,861,—,nezjištěno
+Časová značka,getMarking,378,—,356,—,nezjištěno
+Značky v nahrávce,getRecordMarkingTags,379,—,357,—,nezjištěno
+Funkce přepínače,readSwitchHandler,326,—,320,—,nezjištěno
+Délka podsvícení,readBacklightDuration,299,—,293,—,nezjištěno
+Jas nebo kontrast,readBacklightBright,302,—,296,—,nezjištěno
+Jazyk,readLanguage,305,—,299,—,nezjištěno
+Kontrolka,getLedState,372,—,350,—,nezjištěno
+Apple Find My,readFindMyState,351,—,330,—,nezjištěno
+Probuzení aplikace,readIBeaconWakeupEnabled,335,1287,—,—,nezjištěno
+Synchronizace v klidu,readSyncWhenIdleEnabled,333,—,327,—,nezjištěno
+Výsledek zkoušky Wi-Fi,getSyncInIdleWifiTestResult,415,—,391,—,nezjištěno
+Průběh OTA,getSyncOtaFileInfo,422,—,—,—,nezjištěno
+Provozní stavy,bleDeviceStatus,145,1387,141,1319,nezjištěno
+Schopnosti připojeného zařízení,bleNewFeature,147,1388,142,1320,nezjištěno

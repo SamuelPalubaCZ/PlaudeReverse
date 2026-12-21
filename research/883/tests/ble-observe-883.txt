@@ -1,0 +1,3 @@
+V okolí zachyceno 883 / V1.1.6 / protokol 22. Vlastnictví nelze určit.
+Pozorování BLE: 18 s, 1 odpovídajících vysílačů, 26 hlášení CoreBluetooth, z toho 26 připojitelných.
+Rozestupy hlášení macOS: prostřední 1 ms, nejdelší 13138 ms.

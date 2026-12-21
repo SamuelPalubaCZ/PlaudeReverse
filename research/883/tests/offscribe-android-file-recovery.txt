@@ -1,0 +1,9 @@
+PASS interrupted Android file write survives closing; the next recording is not requested
+PASS a recreated Android file store rejects the wrong offset, then resumes at 1 byte
+PASS sidecar write failure reports a failed run after the original is already stored
+PASS the next queue skips the completed original despite the preceding failure
+PASS a shorter stale fragment is combined with the new suffix for the same recording identity
+PASS a same-size stale fragment is promoted without requesting any bytes
+PASS an oversized stale fragment is discarded and the current data arrives from offset zero
+PASS same UTC instant, Prague title 20.12.2026 01:15 and St. John's title 19.12.2026 20:45; reopening retains the old path
+PASS Prague DST rollback yields equal titles at 02:30; the two sessions remain one hour apart and have separate paths

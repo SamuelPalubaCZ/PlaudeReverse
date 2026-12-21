@@ -1,0 +1,6 @@
+PASS An unrelated event cannot reconstruct a session; a pause with an id can
+OBSERVED A new start selects its own id, but an older stop clears the current clock
+OBSERVED A repeated start for the same id leaves the shared clock paused
+PASS Time spent paused is excluded when both pause and resume arrive
+OBSERVED On adoption from resume alone elapsed time includes any unobserved pause
+OBSERVED Wall-clock adjustments can move elapsed time backwards

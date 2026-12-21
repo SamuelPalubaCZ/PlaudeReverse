@@ -1,0 +1,7 @@
+OpenPlod d7826e87a842e6f16913816a4a5978b4cb3bec41, source server on macOS, synthetic WAVs
+
+PASS: macOS network profile denies outbound TCP to a non-loopback test address
+PASS: stale revision is rejected and leaves the original audio intact
+PASS: re-import of the original under the same source ID resolves to the replacement
+PASS: after restart, 1 second of replacement audio retains the catalog duration of 2 seconds
+PASS: the bookmark at 1.5 seconds and the original source ID both survive replacement

@@ -1,0 +1,6 @@
+PASS backpressure keeps writes pending
+PASS callback for a different peripheral leaves the queue alone
+PASS readiness drains FIFO and completion means submission only
+PASS with-response writes wait one at a time
+PASS successful callback resolves first write and submits second
+PASS write error reaches its own completion and releases the queue
