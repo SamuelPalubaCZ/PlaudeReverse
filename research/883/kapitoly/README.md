@@ -288,7 +288,7 @@
 - [258. Běžná nabídka Androidu pro 883 vynechává RAW files i Access via USB](241-260.md#s258)
 - [259. Tři různé heartbeat cesty a stav napájení přes Wi-Fi](241-260.md#s259)
 - [260. Identifikátor úložiště SDFLASH CID a přiřazení paměťové varianty](241-260.md#s260)
-## Kapitoly 261–266
+## Kapitoly 261–268
 
 - [261. Čtyři kontrolní BLE skeny a opakování detekce v Bounce](261-280.md#s261)
 - [262. Více systémových identifikátorů a výrobní identifikace v BLE](261-280.md#s262)
@@ -296,3 +296,5 @@
 - [264. Kdy Bounce aktualizuje nahrávání na zamčeném iPhonu](261-280.md#s264)
 - [265. Partnerský přístup a distribuce vlastní aplikace pro 883](261-280.md#s265)
 - [266. Apple Najít z Macu a ve virtualizaci](261-280.md#s266)
+- [267. Historické zkoušky Apple Najít s přesnějším rozsahem](261-280.md#s267)
+- [268. Doplňující laboratorní podklady a registry původního PN0300](261-280.md#s268)

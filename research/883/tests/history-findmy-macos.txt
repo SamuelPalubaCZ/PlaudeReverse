@@ -1,0 +1,25 @@
+Apple Najít, doplnění z historických místních zkoušek
+Cíl dokumentace: původní PLAUD Note Pro 883 / V1.1.6 / P22.
+Původní běhy neměly samostatně zaznamenané všechny tři hodnoty současně.
+
+Historické výstupy a stav
+- Aktivní režim byl pozorovaný přes BLE včetně servisních dat FD44.
+- Opakování při kliknutí na Přidat podle zápisu z běhu: 16 odpovídajících oznámení
+  během jedné sekundy a hodnota signálu −47 dBm. Otevřelo se sdílení polohy.
+- Přímé BLE připojení přečetlo šest GATT služeb, bez servisní položky FD44.
+- Dílčí služba rozhraní v iOS Simulatoru 27.0 se spustila, nedovedla pokus
+  k párovací obrazovce. Spuštění samostatné aplikace nebylo úspěšné.
+- Sestavení přímého klienta odmítl linker, protože produkt není povolený klient
+  systémového frameworku. Vlastní diagnostika šla sestavit.
+- Poslední dva tehdejší běhy samostatné diagnostiky hlásily nula zařízení
+  splňujících její filtr. Odlišný výsledek od dřívějšího pozorování odpovídá
+  tomu, že pokusy neprobíhaly jako jeden souvislý sken.
+- Registrace k Apple účtu nebyla dokončena.
+
+Nové opakování bez rádiového spojení
+- swiftc research/883/Check883.swift, režim --test: všechny skupiny prošly.
+  Výstup pokryl výrobní identitu, PnP ID, RSSI, samostatná pole oznámení,
+  vstupní podmínky filtru OpenPlod a intervaly přijatých hlášení.
+- swiftc plaud-sptool.swift, režim check: framework se načetl, Swift modul
+  nebyl dostupný a odpovídající oprávnění procesu nebylo potvrzeno.
+- Nový běh nespouštěl registraci ani práci s účtem.

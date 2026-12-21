@@ -3,6 +3,7 @@
 Vývojová dokumentace a testovací nástroje k původnímu **PLAUD Note Pro PN0300 s profilem 883, firmwarem V1.1.6 a oznámeným protokolem P22**.
 
 - [Technická dokumentace po kapitolách](research/883/kapitoly/README.md) pokrývá zařízení, BLE, USB, firmware, SDK, klienty a možnosti offline práce.
+- [Audit historie výzkumu](research/883/historie-vyzkumu.md) ukazuje, kde jsou dřívější výsledky doložené a co se při srovnání doplnilo.
 - [Matice zjištění](research/883/matice-883.csv) a [deník měření](research/883/mereni.csv) obsahují odkazy na podklady a výsledky.
 - [Zkušební skripty a výstupy](research/883/tests/) obsahují izolované kontroly kódu a měření.
 - [Podklady a fotografie hardwaru PN0300](research/PN0300/README.md) obsahují úplné dokumenty a detailní snímky laboratorního vzorku.
