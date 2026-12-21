@@ -6,10 +6,3 @@ __pycache__/
 .env.*
 *.mobileprovision
 *.p12
-
-# Local crops of the complete PN0300 lab report. Link to the original pages.
-/research/PN0300/battery.png
-/research/PN0300/board.png
-/research/PN0300/chip.png
-/research/PN0300/open.png
-/research/PN0300/view.png

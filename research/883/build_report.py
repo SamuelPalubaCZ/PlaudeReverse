@@ -29,14 +29,17 @@ class Links(HTMLParser):
                 self.urls.append(value)
 
 
-def body_with_registry():
+def markdown_with_registry():
     report = (ROOT / "README.md").read_text(encoding="utf-8")
     registry = (ROOT / "zdroje.md").read_text(encoding="utf-8")
     prefix, audit = report.split(ANCHOR, 1)
     registry = re.sub(r"^## ", "### ", registry, flags=re.MULTILINE)
     registry = registry.replace("# Registr zdrojů a vyloučených shod",
                                 "## 11. Registr zdrojů a vyloučených shod", 1)
-    source = prefix + registry.rstrip() + "\n\n" + ANCHOR + audit
+    return prefix + registry.rstrip() + "\n\n" + ANCHOR + audit
+
+
+def render_markdown(source):
     return markdown.markdown(source, extensions=["tables", "fenced_code", "md_in_html"])
 
 
@@ -64,7 +67,7 @@ def evidence_browser():
 
 
 def render():
-    body = body_with_registry().replace('href="zdroje.md"', 'href="#s11"')
+    body = render_markdown(markdown_with_registry()).replace('href="zdroje.md"', 'href="#s11"')
     if body.count(EVIDENCE_MARKER) != 1:
         raise ValueError("Expected one position for the evidence matrix")
     body = body.replace(EVIDENCE_MARKER, evidence_browser())
@@ -151,10 +154,72 @@ def verify_measurements():
     return len(measured), len(stages)
 
 
+def build_chapter_index(expected_count):
+    source = markdown_with_registry()
+    pattern = r'(?m)^(?:<a id="[^"]+"></a>\n\n)?## (\d+)\. (.+)$'
+    headings = list(re.finditer(pattern, source))
+    if [int(heading[1]) for heading in headings] != list(range(1, expected_count + 1)):
+        raise ValueError("Chapter index does not match the complete report")
+
+    folder = ROOT / "kapitoly"
+    folder.mkdir(exist_ok=True)
+    volumes = {}
+    anchor_files = {}
+    entries = []
+    for index, heading in enumerate(headings):
+        first = index // 20 * 20 + 1
+        last = min(first + 19, expected_count)
+        # Keep the last volume name stable when new chapters are appended.
+        name = f"{first:03d}-{first + 19:03d}.md"
+        number, title = heading.groups()
+        anchor = f"s{number}"
+        end = headings[index + 1].start() if index + 1 < len(headings) else len(source)
+        chunk = f'<a id="{anchor}"></a>\n\n' + source[heading.start():end]
+        for item in re.findall(r'<a id="([^"]+)"></a>', chunk):
+            anchor_files[item] = name
+        volumes.setdefault(name, []).append(chunk)
+        entries.append((name, first, last, anchor, title, number))
+
+    def relocate(url, current):
+        parsed = urlsplit(url)
+        if parsed.scheme or parsed.netloc:
+            return url
+        if not parsed.path and parsed.fragment:
+            if parsed.fragment == "top":
+                return "README.md"
+            target = anchor_files.get(parsed.fragment)
+            if not target:
+                raise ValueError(f"Unknown link in chapter index: {url}")
+            return url if target == current else target + url
+        return "../" + url
+
+    index = [
+        "# PLAUD Note Pro 883 / V1.1.6 / P22",
+        "",
+        "[Celý Markdown](../README.md) · [Interaktivní HTML](../index.html) · "
+        "[Matice důkazů](../matice-883.csv) · [Deník měření](../mereni.csv)",
+        "",
+    ]
+    for name, first, last, anchor, title, number in entries:
+        if int(number) == first:
+            index.extend((f"## Kapitoly {first}–{last}", ""))
+        index.append(f"- [{number}. {title}]({name}#{anchor})")
+    (folder / "README.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+    for name, chunks in volumes.items():
+        body = "".join(chunks)
+        body = re.sub(r'(\]\()([^\s)]+)(\))',
+                      lambda m: m[1] + relocate(m[2], name) + m[3], body)
+        body = "[Všechny kapitoly](README.md) · [Celý Markdown](../README.md)\n\n" + body
+        if len(body.encode("utf-8")) >= 256 * 1024:
+            raise ValueError(f"Reading volume is too large: {name}")
+        (folder / name).write_text(body.rstrip() + "\n", encoding="utf-8")
+
+
 def main():
     page, chapters = render()
     evidence_count = verify(page)
     measurement_count, stage_count = verify_measurements()
+    build_chapter_index(chapters)
     (ROOT / "index.html").write_text(page, encoding="utf-8")
     print(f"{chapters} chapters, {evidence_count} evidence rows, {measurement_count} measurements, "
           f"{stage_count} protocol stages; local links and evidence references verified")
